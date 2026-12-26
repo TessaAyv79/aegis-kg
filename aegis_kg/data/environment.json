@@ -1,5 +1,5 @@
 {
- "_note": "Same fictional bank as AEGIS-SOC (Project D). DC-01, BKP-SRV-01 and the dependency edges were added for Project B.",
+ "_note": "Same fictional bank as AEGIS-SOC. DC-01, BKP-SRV-01 and the dependency edges were added for this graph.",
  "organization": "Northbridge Financial",
  "assets": [
   {
