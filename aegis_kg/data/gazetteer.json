@@ -1,0 +1,34 @@
+{
+ "threat-actor": {
+  "COPPER JACKAL": [
+   "Copper Jackal",
+   "CJ-Affiliates"
+  ],
+  "VELVET HERON": [
+   "Velvet Heron"
+  ]
+ },
+ "campaign": {
+  "GLASS LEDGER": [
+   "Glass Ledger",
+   "OP-GLASS-LEDGER"
+  ],
+  "PAPER VAULT": [
+   "Paper Vault"
+  ]
+ },
+ "malware": {
+  "LedgerLock": [
+   "Ledger Lock",
+   "LLock"
+  ],
+  "PaleLantern": [
+   "Pale Lantern"
+  ]
+ },
+ "organization": {
+  "Northbridge Financial": [
+   "Northbridge"
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "_note": "Maker-checker corrections to machine-extracted triples. The wrong edge is refuted, not silently deleted, so the history stays auditable.",
+ "corrections": [
+  {
+   "ref": "CORR-01",
+   "report": "RPT-02",
+   "maker": "analyst.tessa",
+   "checker": "lead.morgan",
+   "date": "2026-12-16",
+   "reason": "'The group' refers to COPPER JACKAL, not to the LedgerLock malware.",
+   "refute": [
+    "LedgerLock",
+    "exploits",
+    "CVE-2023-4966"
+   ],
+   "assert": [
+    "COPPER JACKAL",
+    "exploits",
+    "CVE-2023-4966"
+   ]
+  }
+ ]
+}

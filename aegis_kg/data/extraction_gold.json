@@ -1,0 +1,316 @@
+{
+ "_note": "Hand-labelled triples. '!' marks a negated claim. 'dev' texts were used while writing the patterns; 'held_out' texts were not, and the patterns were not changed after scoring them.",
+ "dev": {
+  "RPT-01": [
+   [
+    "PAPER VAULT",
+    "attributed-to",
+    "COPPER JACKAL"
+   ],
+   [
+    "PAPER VAULT",
+    "uses",
+    "LedgerLock"
+   ],
+   [
+    "PAPER VAULT",
+    "uses",
+    "T1021.001"
+   ],
+   [
+    "PAPER VAULT",
+    "uses",
+    "T1003.001"
+   ],
+   [
+    "PAPER VAULT",
+    "uses",
+    "T1567.002"
+   ],
+   [
+    "PAPER VAULT",
+    "exploits",
+    "CVE-2020-1472"
+   ],
+   [
+    "PAPER VAULT",
+    "uses",
+    "invoice-vault.example"
+   ],
+   [
+    "invoice-vault.example",
+    "resolves-to",
+    "203.0.113.77"
+   ]
+  ],
+  "RPT-02": [
+   [
+    "COPPER JACKAL",
+    "uses",
+    "LedgerLock"
+   ],
+   [
+    "LedgerLock",
+    "communicates-with",
+    "203.0.113.77"
+   ],
+   [
+    "COPPER JACKAL",
+    "exploits",
+    "CVE-2023-4966"
+   ],
+   [
+    "LedgerLock",
+    "uses",
+    "T1486"
+   ],
+   [
+    "LedgerLock",
+    "uses",
+    "T1490"
+   ],
+   [
+    "COPPER JACKAL",
+    "uses",
+    "T1003.001"
+   ],
+   [
+    "COPPER JACKAL",
+    "uses",
+    "T1567.002"
+   ]
+  ],
+  "RPT-03": [
+   [
+    "COPPER JACKAL",
+    "uses",
+    "LedgerLock"
+   ],
+   [
+    "LedgerLock",
+    "communicates-with",
+    "203.0.113.77"
+   ]
+  ],
+  "RPT-04": [
+   [
+    "VELVET HERON",
+    "uses",
+    "PaleLantern"
+   ],
+   [
+    "PaleLantern",
+    "communicates-with",
+    "cdn-ledger-sync.example"
+   ],
+   [
+    "cdn-ledger-sync.example",
+    "resolves-to",
+    "203.0.113.77"
+   ],
+   [
+    "GLASS LEDGER",
+    "attributed-to",
+    "VELVET HERON"
+   ],
+   [
+    "VELVET HERON",
+    "uses",
+    "T1566.002"
+   ],
+   [
+    "VELVET HERON",
+    "uses",
+    "T1059.001"
+   ],
+   [
+    "VELVET HERON",
+    "uses",
+    "T1053.005"
+   ],
+   [
+    "9f2c1a7d4e8b0c3f5a6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b",
+    "indicates",
+    "PaleLantern"
+   ]
+  ],
+  "RPT-05": [
+   [
+    "GLASS LEDGER",
+    "targets",
+    "Northbridge Financial"
+   ],
+   [
+    "GLASS LEDGER",
+    "uses",
+    "secure-mailbox-verify.example"
+   ],
+   [
+    "GLASS LEDGER",
+    "uses",
+    "T1566.002"
+   ],
+   [
+    "secure-mailbox-verify.example",
+    "resolves-to",
+    "198.51.100.23"
+   ],
+   [
+    "GLASS LEDGER",
+    "uses",
+    "T1621"
+   ],
+   [
+    "GLASS LEDGER",
+    "uses",
+    "T1557"
+   ],
+   [
+    "GLASS LEDGER",
+    "uses",
+    "PaleLantern"
+   ],
+   [
+    "PaleLantern",
+    "drops",
+    "LedgerLock"
+   ],
+   [
+    "GLASS LEDGER",
+    "exploits",
+    "CVE-2023-4966"
+   ]
+  ],
+  "RPT-06": [
+   [
+    "GLASS LEDGER",
+    "attributed-to",
+    "COPPER JACKAL"
+   ],
+   [
+    "GLASS LEDGER",
+    "!attributed-to",
+    "VELVET HERON"
+   ],
+   [
+    "GLASS LEDGER",
+    "uses",
+    "vault-upload.example"
+   ],
+   [
+    "GLASS LEDGER",
+    "uses",
+    "T1567.002"
+   ]
+  ],
+  "RPT-07": [
+   [
+    "LedgerLock",
+    "communicates-with",
+    "192.0.2.44"
+   ]
+  ],
+  "RPT-08": [
+   [
+    "LedgerLock",
+    "communicates-with",
+    "paynet-clearing.example"
+   ],
+   [
+    "LedgerLock",
+    "communicates-with",
+    "10.20.0.5"
+   ],
+   [
+    "GLASS LEDGER",
+    "attributed-to",
+    "Wizard Spider"
+   ]
+  ]
+ },
+ "held_out": [
+  {
+   "id": "HO-1",
+   "text": "Analysts saw LedgerLock being deployed by COPPER JACKAL after lateral movement over Remote Desktop Protocol. Traffic to 198.51.100[.]90 came from the PaleLantern implant. It also created a scheduled task (T1053.005).",
+   "gold": [
+    [
+     "COPPER JACKAL",
+     "uses",
+     "LedgerLock"
+    ],
+    [
+     "COPPER JACKAL",
+     "uses",
+     "T1021.001"
+    ],
+    [
+     "PaleLantern",
+     "communicates-with",
+     "198.51.100.90"
+    ],
+    [
+     "PaleLantern",
+     "uses",
+     "T1053.005"
+    ]
+   ]
+  },
+  {
+   "id": "HO-2",
+   "text": "VELVET HERON, unlike COPPER JACKAL, does not use LedgerLock. The group relies on PaleLantern and on PowerShell. CVE-2023-4966 was exploited by VELVET HERON in two cases.",
+   "gold": [
+    [
+     "VELVET HERON",
+     "!uses",
+     "LedgerLock"
+    ],
+    [
+     "VELVET HERON",
+     "uses",
+     "PaleLantern"
+    ],
+    [
+     "VELVET HERON",
+     "uses",
+     "T1059.001"
+    ],
+    [
+     "VELVET HERON",
+     "exploits",
+     "CVE-2023-4966"
+    ]
+   ]
+  },
+  {
+   "id": "HO-3",
+   "text": "During PAPER VAULT the intruders dumped LSASS Memory and sent archives to cloud storage. ledger-mirror[.]example, a PaleLantern server, pointed to 203.0.113[.]80. The operation also hit Northbridge Financial.",
+   "gold": [
+    [
+     "PAPER VAULT",
+     "uses",
+     "T1003.001"
+    ],
+    [
+     "PAPER VAULT",
+     "uses",
+     "T1567.002"
+    ],
+    [
+     "PaleLantern",
+     "communicates-with",
+     "ledger-mirror.example"
+    ],
+    [
+     "ledger-mirror.example",
+     "resolves-to",
+     "203.0.113.80"
+    ],
+    [
+     "PAPER VAULT",
+     "targets",
+     "Northbridge Financial"
+    ]
+   ]
+  }
+ ]
+}

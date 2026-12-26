@@ -1,0 +1,42 @@
+{
+ "_note": "Hand-written example of what an LLM extractor could return for RPT-05, with typical errors. No model was called.",
+ "report": "RPT-05",
+ "triples": [
+  {
+   "s": "GLASS LEDGER",
+   "r": "uses",
+   "o": "PaleLantern",
+   "quote": "GLASS LEDGER uses the PaleLantern loader."
+  },
+  {
+   "s": "GLASS LEDGER",
+   "r": "exploits",
+   "o": "CVE-2023-4966",
+   "quote": "GLASS LEDGER exploits CVE-2023-4966 on remote access gateways."
+  },
+  {
+   "s": "GLASS LEDGER",
+   "r": "uses",
+   "o": "T1999",
+   "quote": "GLASS LEDGER uses T1999."
+  },
+  {
+   "s": "GLASS LEDGER",
+   "r": "attributed-to",
+   "o": "COPPER JACKAL",
+   "quote": "GLASS LEDGER is run by COPPER JACKAL."
+  },
+  {
+   "s": "198.51.100.23",
+   "r": "attributed-to",
+   "o": "VELVET HERON",
+   "quote": "resolves to 198.51.100[.]23"
+  },
+  {
+   "s": "PaleLantern",
+   "r": "drops",
+   "o": "LedgerLock",
+   "quote": "PaleLantern drops LedgerLock."
+  }
+ ]
+}

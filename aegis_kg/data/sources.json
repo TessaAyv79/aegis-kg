@@ -1,0 +1,32 @@
+{
+ "_note": "Admiralty reliability A-F. Same simulated sources as AEGIS-SOC.",
+ "sources": {
+  "GovCERT-CA": {
+   "reliability": "A"
+  },
+  "FinISAC-share": {
+   "reliability": "B"
+  },
+  "VendorX-TI": {
+   "reliability": "B"
+  },
+  "OSINT-community": {
+   "reliability": "C"
+  },
+  "PasteScraper": {
+   "reliability": "E"
+  },
+  "internal-SIEM": {
+   "reliability": "A"
+  },
+  "MITRE-ATTACK": {
+   "reliability": "A"
+  },
+  "NVD-KEV": {
+   "reliability": "A"
+  },
+  "MITRE-CAPEC": {
+   "reliability": "A"
+  }
+ }
+}

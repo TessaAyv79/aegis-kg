@@ -1,0 +1,322 @@
+{
+ "_note": "Same fictional bank as AEGIS-SOC (Project D). DC-01, BKP-SRV-01 and the dependency edges were added for Project B.",
+ "organization": "Northbridge Financial",
+ "assets": [
+  {
+   "id": "VPN-GW-01",
+   "kind": "appliance",
+   "role": "Remote access gateway (NetScaler ADC/Gateway)",
+   "criticality": 4,
+   "crown_jewel": false,
+   "internet_facing": true
+  },
+  {
+   "id": "MAIL-GW-01",
+   "kind": "appliance",
+   "role": "Secure email gateway",
+   "criticality": 3,
+   "crown_jewel": false,
+   "internet_facing": true
+  },
+  {
+   "id": "WS-RET-0142",
+   "kind": "workstation",
+   "role": "Retail Banking workstation",
+   "criticality": 2,
+   "crown_jewel": false,
+   "internet_facing": false
+  },
+  {
+   "id": "WS-TRS-0007",
+   "kind": "workstation",
+   "role": "Treasury workstation",
+   "criticality": 4,
+   "crown_jewel": false,
+   "internet_facing": false
+  },
+  {
+   "id": "PRN-SRV-03",
+   "kind": "server",
+   "role": "Internal print server",
+   "criticality": 1,
+   "crown_jewel": false,
+   "internet_facing": false
+  },
+  {
+   "id": "DC-01",
+   "kind": "server",
+   "role": "Active Directory domain controller",
+   "criticality": 5,
+   "crown_jewel": true,
+   "internet_facing": false
+  },
+  {
+   "id": "BKP-SRV-01",
+   "kind": "server",
+   "role": "Backup server",
+   "criticality": 4,
+   "crown_jewel": false,
+   "internet_facing": false
+  },
+  {
+   "id": "CBS-APP-01",
+   "kind": "server",
+   "role": "Core banking application server",
+   "criticality": 5,
+   "crown_jewel": true,
+   "internet_facing": false
+  },
+  {
+   "id": "SWIFT-GW-01",
+   "kind": "server",
+   "role": "SWIFT messaging gateway",
+   "criticality": 5,
+   "crown_jewel": true,
+   "internet_facing": false
+  }
+ ],
+ "reaches": [
+  [
+   "VPN-GW-01",
+   "WS-TRS-0007"
+  ],
+  [
+   "VPN-GW-01",
+   "WS-RET-0142"
+  ],
+  [
+   "MAIL-GW-01",
+   "WS-RET-0142"
+  ],
+  [
+   "WS-RET-0142",
+   "DC-01"
+  ],
+  [
+   "WS-RET-0142",
+   "PRN-SRV-03"
+  ],
+  [
+   "WS-TRS-0007",
+   "SWIFT-GW-01"
+  ],
+  [
+   "DC-01",
+   "CBS-APP-01"
+  ],
+  [
+   "DC-01",
+   "BKP-SRV-01"
+  ],
+  [
+   "DC-01",
+   "SWIFT-GW-01"
+  ]
+ ],
+ "vulnerabilities": [
+  {
+   "id": "CVE-2023-4966",
+   "name": "Citrix Bleed",
+   "cwe": "CWE-119",
+   "kev": true,
+   "assets": [
+    "VPN-GW-01"
+   ]
+  },
+  {
+   "id": "CVE-2020-1472",
+   "name": "Zerologon",
+   "cwe": "CWE-330",
+   "kev": true,
+   "assets": [
+    "DC-01"
+   ]
+  },
+  {
+   "id": "CVE-2021-34527",
+   "name": "PrintNightmare",
+   "cwe": null,
+   "kev": true,
+   "assets": [
+    "PRN-SRV-03"
+   ]
+  }
+ ],
+ "cwe": {
+  "CWE-119": "Improper Restriction of Operations within the Bounds of a Memory Buffer",
+  "CWE-330": "Use of Insufficiently Random Values"
+ },
+ "capec": {
+  "CAPEC-123": {
+   "name": "Buffer Manipulation",
+   "cwe": [
+    "CWE-119"
+   ],
+   "attack": []
+  },
+  "CAPEC-112": {
+   "name": "Brute Force",
+   "cwe": [
+    "CWE-330"
+   ],
+   "attack": [
+    "T1110"
+   ]
+  }
+ },
+ "risks": [
+  {
+   "id": "RISK-PAYMENTS",
+   "name": "Payment and SWIFT outage",
+   "impact": 5,
+   "assets": [
+    "SWIFT-GW-01"
+   ]
+  },
+  {
+   "id": "RISK-COREBANK",
+   "name": "Core banking unavailable",
+   "impact": 5,
+   "assets": [
+    "CBS-APP-01"
+   ]
+  },
+  {
+   "id": "RISK-RECOVERY",
+   "name": "Backups destroyed, longer recovery",
+   "impact": 4,
+   "assets": [
+    "BKP-SRV-01"
+   ]
+  },
+  {
+   "id": "RISK-PRIVACY",
+   "name": "Customer data disclosure and regulatory reporting",
+   "impact": 5,
+   "assets": [
+    "CBS-APP-01"
+   ]
+  },
+  {
+   "id": "RISK-FRAUD",
+   "name": "Fraudulent wire transfers",
+   "impact": 5,
+   "assets": [
+    "WS-TRS-0007",
+    "SWIFT-GW-01"
+   ]
+  }
+ ],
+ "allowlist": {
+  "domains": [
+   "paynet-clearing.example",
+   "northbridge.example",
+   "swift-gw.northbridge.example"
+  ],
+  "ip_prefixes": [
+   "10.",
+   "192.168."
+  ]
+ },
+ "incidents": [
+  {
+   "id": "ALERT-2001",
+   "date": "2026-12-14",
+   "title": "Credential phishing, Retail Banking",
+   "asset": "MAIL-GW-01",
+   "iocs": [
+    "secure-mailbox-verify.example"
+   ],
+   "cves": [],
+   "techniques": [
+    "T1566.002"
+   ]
+  },
+  {
+   "id": "ALERT-2002",
+   "date": "2026-12-14",
+   "title": "MFA fatigue, privileged SWIFT operator",
+   "asset": "WS-TRS-0007",
+   "iocs": [
+    "198.51.100.23"
+   ],
+   "cves": [],
+   "techniques": [
+    "T1621",
+    "T1557"
+   ]
+  },
+  {
+   "id": "ALERT-2003",
+   "date": "2026-12-15",
+   "title": "Ransomware precursor chain, workstation",
+   "asset": "WS-RET-0142",
+   "iocs": [
+    "9f2c1a7d4e8b0c3f5a6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b"
+   ],
+   "cves": [],
+   "techniques": [
+    "T1059.001",
+    "T1053.005",
+    "T1003.001",
+    "T1071.001",
+    "T1490"
+   ]
+  },
+  {
+   "id": "ALERT-2004",
+   "date": "2026-12-15",
+   "title": "Beacon from core banking server",
+   "asset": "CBS-APP-01",
+   "iocs": [
+    "203.0.113.77"
+   ],
+   "cves": [],
+   "techniques": [
+    "T1059.001",
+    "T1053.005",
+    "T1071.001"
+   ]
+  },
+  {
+   "id": "ALERT-2006",
+   "date": "2026-12-15",
+   "title": "Known-exploited CVE on VPN gateway",
+   "asset": "VPN-GW-01",
+   "iocs": [],
+   "cves": [
+    "CVE-2023-4966"
+   ],
+   "techniques": []
+  },
+  {
+   "id": "ALERT-2007",
+   "date": "2026-12-15",
+   "title": "Password spraying on VPN gateway",
+   "asset": "VPN-GW-01",
+   "iocs": [
+    "198.51.100.101",
+    "198.51.100.102",
+    "198.51.100.103",
+    "198.51.100.104",
+    "198.51.100.105",
+    "198.51.100.106",
+    "198.51.100.107",
+    "198.51.100.108",
+    "198.51.100.109",
+    "198.51.100.110",
+    "198.51.100.111",
+    "198.51.100.112",
+    "198.51.100.113",
+    "198.51.100.114"
+   ],
+   "cves": [],
+   "techniques": [
+    "T1110.003"
+   ]
+  }
+ ],
+ "control_incidents": [
+  "ALERT-2007"
+ ]
+}
