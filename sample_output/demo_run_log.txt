@@ -51,7 +51,7 @@
   [PASS] Privacy                          0 in the shared bundle; 0 AMBER references
   [PASS] Computational cost               build 7 ms, correlation 2 ms on a laptop-size graph
 
-=== 7. Brief requirements =====================================================
+=== 7. Design requirements ====================================================
   [PASS] B1   Task 1: limits of IOC-based CTI shown on data        8 limits, 4 duplicate claims merged
   [PASS] B2   Task 2: entities, relations, ontology, traversal     15 entity types, 16 relations
   [PASS] B3a  Task 3: STIX 2.1 and TAXII 2.1 round trip            45 objects served, 17 triples read back
