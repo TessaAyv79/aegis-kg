@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1790 1120" font-family="Segoe UI, Arial, sans-serif"><title>CTI knowledge graph for the GLASS LEDGER ransomware campaign</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7a7f87"/></marker></defs><rect width="1790" height="1120" fill="#fff"/>
+<text x="30" y="38" font-size="22" font-weight="600" fill="#191919" text-anchor="start">CTI knowledge graph: GLASS LEDGER ransomware campaign against Northbridge Financial (fictional)</text>
+<text x="30" y="62" font-size="14" font-weight="400" fill="#555" text-anchor="start">Numbers are the belief (0 to 1) stored on each edge. Dashed lines are judgements, not observations.</text>
+<text x="30" y="98" font-size="15" font-weight="600" fill="#444" text-anchor="start">Actor hypotheses</text>
+<text x="300" y="98" font-size="15" font-weight="600" fill="#444" text-anchor="start">Campaigns</text>
+<text x="570" y="98" font-size="15" font-weight="600" fill="#444" text-anchor="start">Malware and CVEs</text>
+<text x="930" y="98" font-size="15" font-weight="600" fill="#444" text-anchor="start">Indicators (IoCs)</text>
+<text x="1270" y="98" font-size="15" font-weight="600" fill="#444" text-anchor="start">Bank assets</text>
+<text x="1555" y="98" font-size="15" font-weight="600" fill="#444" text-anchor="start">Organisational risks</text>
+<path d="M300,357.0 C271.5,357.0 271.5,267.0 243,267.0" fill="none" stroke="#c98a00" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<path d="M300,357.0 C271.5,357.0 271.5,637.0 243,637.0" fill="none" stroke="#7a7f87" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<path d="M300,727.0 C271.5,727.0 271.5,637.0 243,637.0" fill="none" stroke="#7a7f87" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<path d="M506,357.0 C534.5,357.0 534.5,147.0 563,147.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M506,357.0 C534.5,357.0 534.5,527.0 563,527.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M506,357.0 C714.5,357.0 714.5,247.0 923,247.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M506,357.0 C714.5,357.0 714.5,442.0 923,442.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M1033.0,274 L1033.0,323" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M673.0,554 L673.0,603" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M930,527.0 C856.5,527.0 856.5,527.0 783,527.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M776,527.0 C849.5,527.0 849.5,612.0 923,612.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M1033.0,639 L1033.0,683" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M776,637.0 C849.5,637.0 849.5,717.0 923,717.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M506,727.0 C534.5,727.0 534.5,637.0 563,637.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M506,727.0 C534.5,727.0 534.5,817.0 563,817.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M776,147.0 C1019.5,147.0 1019.5,147.0 1263,147.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M776,817.0 C1019.5,817.0 1019.5,817.0 1263,817.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M1136,247.0 C1199.5,247.0 1199.5,247.0 1263,247.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M1136,357.0 C1199.5,357.0 1199.5,357.0 1263,357.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M1136,527.0 C1199.5,527.0 1199.5,527.0 1263,527.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M1136,717.0 C1199.5,717.0 1199.5,717.0 1263,717.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M1476,357.0 C1512.0,357.0 1512.0,377.0 1548,377.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M1476,357.0 C1512.0,357.0 1512.0,267.0 1548,267.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M1476,717.0 C1512.0,717.0 1512.0,667.0 1548,667.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M1476,717.0 C1512.0,717.0 1512.0,762.0 1548,762.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<path d="M1476,817.0 C1512.0,817.0 1512.0,857.0 1548,857.0" fill="none" stroke="#7a7f87" stroke-width="1.8"  marker-end="url(#a)"/>
+<rect x="30" y="240" width="206" height="54" rx="8" fill="#fff" stroke="#ec4647" stroke-width="2"/><rect x="30" y="248" width="5" height="38" fill="#ec4647"/>
+<text x="44" y="263" font-size="14" font-weight="600" fill="#191919" text-anchor="start">VELVET HERON</text>
+<text x="44" y="282" font-size="12" font-weight="400" fill="#555" text-anchor="start">Actor hypothesis H2</text>
+<rect x="30" y="610" width="206" height="54" rx="8" fill="#fff" stroke="#ec4647" stroke-width="2"/><rect x="30" y="618" width="5" height="38" fill="#ec4647"/>
+<text x="44" y="633" font-size="14" font-weight="600" fill="#191919" text-anchor="start">COPPER JACKAL</text>
+<text x="44" y="652" font-size="12" font-weight="400" fill="#555" text-anchor="start">Actor hypothesis H1</text>
+<rect x="300" y="330" width="206" height="54" rx="8" fill="#fff" stroke="#ec4647" stroke-width="2"/><rect x="300" y="338" width="5" height="38" fill="#ec4647"/>
+<text x="314" y="353" font-size="14" font-weight="600" fill="#191919" text-anchor="start">GLASS LEDGER</text>
+<text x="314" y="372" font-size="12" font-weight="400" fill="#555" text-anchor="start">Campaign, December 2026</text>
+<rect x="300" y="700" width="206" height="54" rx="8" fill="#fff" stroke="#ec4647" stroke-width="2"/><rect x="300" y="708" width="5" height="38" fill="#ec4647"/>
+<text x="314" y="723" font-size="14" font-weight="600" fill="#191919" text-anchor="start">PAPER VAULT</text>
+<text x="314" y="742" font-size="12" font-weight="400" fill="#555" text-anchor="start">Campaign, October 2025</text>
+<rect x="570" y="120" width="206" height="54" rx="8" fill="#fff" stroke="#6a4ce2" stroke-width="2"/><rect x="570" y="128" width="5" height="38" fill="#6a4ce2"/>
+<text x="584" y="143" font-size="14" font-weight="600" fill="#191919" text-anchor="start">CVE-2023-4966</text>
+<text x="584" y="162" font-size="12" font-weight="400" fill="#555" text-anchor="start">Citrix Bleed, KEV</text>
+<rect x="570" y="500" width="206" height="54" rx="8" fill="#fff" stroke="#ec4647" stroke-width="2"/><rect x="570" y="508" width="5" height="38" fill="#ec4647"/>
+<text x="584" y="523" font-size="14" font-weight="600" fill="#191919" text-anchor="start">PaleLantern</text>
+<text x="584" y="542" font-size="12" font-weight="400" fill="#555" text-anchor="start">Loader</text>
+<rect x="570" y="610" width="206" height="54" rx="8" fill="#fff" stroke="#ec4647" stroke-width="2"/><rect x="570" y="618" width="5" height="38" fill="#ec4647"/>
+<text x="584" y="633" font-size="14" font-weight="600" fill="#191919" text-anchor="start">LedgerLock</text>
+<text x="584" y="652" font-size="12" font-weight="400" fill="#555" text-anchor="start">Ransomware</text>
+<rect x="570" y="790" width="206" height="54" rx="8" fill="#fff" stroke="#6a4ce2" stroke-width="2"/><rect x="570" y="798" width="5" height="38" fill="#6a4ce2"/>
+<text x="584" y="813" font-size="14" font-weight="600" fill="#191919" text-anchor="start">CVE-2020-1472</text>
+<text x="584" y="832" font-size="12" font-weight="400" fill="#555" text-anchor="start">Zerologon, KEV</text>
+<rect x="930" y="220" width="206" height="54" rx="8" fill="#fff" stroke="#257de0" stroke-width="2"/><rect x="930" y="228" width="5" height="38" fill="#257de0"/>
+<text x="944" y="243" font-size="11.8" font-weight="600" fill="#191919" text-anchor="start">secure-mailbox-verify.example</text>
+<text x="944" y="262" font-size="12" font-weight="400" fill="#555" text-anchor="start">Phishing domain</text>
+<rect x="930" y="330" width="206" height="54" rx="8" fill="#fff" stroke="#257de0" stroke-width="2"/><rect x="930" y="338" width="5" height="38" fill="#257de0"/>
+<text x="944" y="353" font-size="14" font-weight="600" fill="#191919" text-anchor="start">198.51.100.23</text>
+<text x="944" y="372" font-size="12" font-weight="400" fill="#555" text-anchor="start">AiTM proxy IP</text>
+<rect x="930" y="415" width="206" height="54" rx="8" fill="#fff" stroke="#257de0" stroke-width="2"/><rect x="930" y="423" width="5" height="38" fill="#257de0"/>
+<text x="944" y="438" font-size="14" font-weight="600" fill="#191919" text-anchor="start">vault-upload.example</text>
+<text x="944" y="457" font-size="12" font-weight="400" fill="#555" text-anchor="start">Exfiltration domain</text>
+<rect x="930" y="500" width="206" height="54" rx="8" fill="#fff" stroke="#257de0" stroke-width="2"/><rect x="930" y="508" width="5" height="38" fill="#257de0"/>
+<text x="944" y="523" font-size="14" font-weight="600" fill="#191919" text-anchor="start">9f2c1a7d4e8b0c3f5a…</text>
+<text x="944" y="542" font-size="12" font-weight="400" fill="#555" text-anchor="start">Loader SHA-256</text>
+<rect x="930" y="585" width="206" height="54" rx="8" fill="#fff" stroke="#257de0" stroke-width="2"/><rect x="930" y="593" width="5" height="38" fill="#257de0"/>
+<text x="944" y="608" font-size="14" font-weight="600" fill="#191919" text-anchor="start">cdn-ledger-sync.example</text>
+<text x="944" y="627" font-size="12" font-weight="400" fill="#555" text-anchor="start">Staging domain</text>
+<rect x="930" y="690" width="206" height="54" rx="8" fill="#fff" stroke="#257de0" stroke-width="2"/><rect x="930" y="698" width="5" height="38" fill="#257de0"/>
+<text x="944" y="713" font-size="14" font-weight="600" fill="#191919" text-anchor="start">203.0.113.77</text>
+<text x="944" y="732" font-size="12" font-weight="400" fill="#555" text-anchor="start">C2 address</text>
+<rect x="1270" y="120" width="206" height="54" rx="8" fill="#fff" stroke="#008a17" stroke-width="2"/><rect x="1270" y="128" width="5" height="38" fill="#008a17"/>
+<text x="1284" y="143" font-size="14" font-weight="600" fill="#191919" text-anchor="start">VPN-GW-01</text>
+<text x="1284" y="162" font-size="12" font-weight="400" fill="#555" text-anchor="start">NetScaler, internet-facing</text>
+<rect x="1270" y="220" width="206" height="54" rx="8" fill="#fff" stroke="#008a17" stroke-width="2"/><rect x="1270" y="228" width="5" height="38" fill="#008a17"/>
+<text x="1284" y="243" font-size="14" font-weight="600" fill="#191919" text-anchor="start">MAIL-GW-01</text>
+<text x="1284" y="262" font-size="12" font-weight="400" fill="#555" text-anchor="start">Email gateway</text>
+<rect x="1270" y="330" width="206" height="54" rx="8" fill="#fff" stroke="#008a17" stroke-width="2"/><rect x="1270" y="338" width="5" height="38" fill="#008a17"/>
+<text x="1284" y="353" font-size="14" font-weight="600" fill="#191919" text-anchor="start">WS-TRS-0007</text>
+<text x="1284" y="372" font-size="12" font-weight="400" fill="#555" text-anchor="start">Treasury, SWIFT operator</text>
+<rect x="1270" y="500" width="206" height="54" rx="8" fill="#fff" stroke="#008a17" stroke-width="2"/><rect x="1270" y="508" width="5" height="38" fill="#008a17"/>
+<text x="1284" y="523" font-size="14" font-weight="600" fill="#191919" text-anchor="start">WS-RET-0142</text>
+<text x="1284" y="542" font-size="12" font-weight="400" fill="#555" text-anchor="start">Retail workstation</text>
+<rect x="1270" y="690" width="206" height="54" rx="8" fill="#fff" stroke="#008a17" stroke-width="2"/><rect x="1270" y="698" width="5" height="38" fill="#008a17"/>
+<text x="1284" y="713" font-size="14" font-weight="600" fill="#191919" text-anchor="start">CBS-APP-01</text>
+<text x="1284" y="732" font-size="12" font-weight="400" fill="#555" text-anchor="start">Core banking, crown jewel</text>
+<rect x="1270" y="790" width="206" height="54" rx="8" fill="#fff" stroke="#008a17" stroke-width="2"/><rect x="1270" y="798" width="5" height="38" fill="#008a17"/>
+<text x="1284" y="813" font-size="14" font-weight="600" fill="#191919" text-anchor="start">DC-01</text>
+<text x="1284" y="832" font-size="12" font-weight="400" fill="#555" text-anchor="start">Domain controller</text>
+<rect x="1555" y="240" width="206" height="54" rx="8" fill="#fff" stroke="#008a17" stroke-width="2"/><rect x="1555" y="248" width="5" height="38" fill="#008a17"/>
+<text x="1569" y="263" font-size="14" font-weight="600" fill="#191919" text-anchor="start">RISK-PAYMENTS</text>
+<text x="1569" y="282" font-size="12" font-weight="400" fill="#555" text-anchor="start">Payment and SWIFT outage</text>
+<rect x="1555" y="350" width="206" height="54" rx="8" fill="#fff" stroke="#008a17" stroke-width="2"/><rect x="1555" y="358" width="5" height="38" fill="#008a17"/>
+<text x="1569" y="373" font-size="14" font-weight="600" fill="#191919" text-anchor="start">RISK-FRAUD</text>
+<text x="1569" y="392" font-size="12" font-weight="400" fill="#555" text-anchor="start">Fraudulent wires</text>
+<rect x="1555" y="640" width="206" height="54" rx="8" fill="#fff" stroke="#008a17" stroke-width="2"/><rect x="1555" y="648" width="5" height="38" fill="#008a17"/>
+<text x="1569" y="663" font-size="14" font-weight="600" fill="#191919" text-anchor="start">RISK-COREBANK</text>
+<text x="1569" y="682" font-size="12" font-weight="400" fill="#555" text-anchor="start">Core banking down</text>
+<rect x="1555" y="735" width="206" height="54" rx="8" fill="#fff" stroke="#008a17" stroke-width="2"/><rect x="1555" y="743" width="5" height="38" fill="#008a17"/>
+<text x="1569" y="758" font-size="14" font-weight="600" fill="#191919" text-anchor="start">RISK-PRIVACY</text>
+<text x="1569" y="777" font-size="12" font-weight="400" fill="#555" text-anchor="start">Data disclosure, reporting</text>
+<rect x="1555" y="830" width="206" height="54" rx="8" fill="#fff" stroke="#008a17" stroke-width="2"/><rect x="1555" y="838" width="5" height="38" fill="#008a17"/>
+<text x="1569" y="853" font-size="14" font-weight="600" fill="#191919" text-anchor="start">RISK-RECOVERY</text>
+<text x="1569" y="872" font-size="12" font-weight="400" fill="#555" text-anchor="start">Backups destroyed</text>
+<rect x="178" y="302" width="187" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="272" y="316" font-size="11.5" font-weight="400" fill="#8a5a00" text-anchor="middle">attributed-to 0.09 (disputed)</text>
+<rect x="212" y="487" width="120" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="272" y="501" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">attributed-to 0.57</text>
+<rect x="212" y="672" width="120" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="272" y="686" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">attributed-to 0.56</text>
+<rect x="490" y="242" width="89" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="534" y="256" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">exploits 0.68</text>
+<rect x="502" y="432" width="65" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="534" y="446" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">uses 0.68</text>
+<rect x="682" y="292" width="65" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="714" y="306" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">uses 0.67</text>
+<rect x="682" y="390" width="65" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="714" y="404" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">uses 0.67</text>
+<rect x="979" y="288" width="108" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="1033" y="302" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">resolves-to 0.67</text>
+<rect x="638" y="568" width="71" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="673" y="582" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">drops 0.68</text>
+<rect x="809" y="517" width="95" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="856" y="531" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">indicates 0.57</text>
+<rect x="777" y="560" width="144" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="850" y="574" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">communicates-with 0.56</text>
+<rect x="979" y="651" width="108" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="1033" y="665" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">resolves-to 0.56</text>
+<rect x="777" y="667" width="144" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="850" y="681" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">communicates-with 0.79</text>
+<rect x="502" y="672" width="65" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="534" y="686" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">uses 0.56</text>
+<rect x="490" y="762" width="89" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="534" y="776" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">exploits 0.56</text>
+<rect x="978" y="137" width="83" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="1020" y="151" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">affects 0.95</text>
+<rect x="978" y="807" width="83" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="1020" y="821" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">affects 0.95</text>
+<rect x="1164" y="237" width="71" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="1200" y="251" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">ALERT-2001</text>
+<rect x="1164" y="347" width="71" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="1200" y="361" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">ALERT-2002</text>
+<rect x="1164" y="517" width="71" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="1200" y="531" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">ALERT-2003</text>
+<rect x="1164" y="707" width="71" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="1200" y="721" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">ALERT-2004</text>
+<rect x="1461" y="302" width="102" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="1512" y="316" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">via SWIFT-GW-01</text>
+<rect x="1464" y="827" width="95" height="19" rx="4" fill="#fff" stroke="#e3e3e3"/>
+<text x="1512" y="841" font-size="11.5" font-weight="400" fill="#333" text-anchor="middle">via BKP-SRV-01</text>
+<text x="30" y="930" font-size="14" font-weight="600" fill="#444" text-anchor="start">ATT&amp;CK techniques (v20.1). A technique listed more than once is a single node in the graph; it is repeated here to keep the drawing readable.</text>
+<rect x="30" y="945" width="326" height="118" rx="8" fill="#fff" stroke="#6a4ce2" stroke-width="1.5"/>
+<text x="42" y="966" font-size="13" font-weight="600" fill="#191919" text-anchor="start">GLASS LEDGER uses</text>
+<text x="42" y="988" font-size="12.5" font-weight="400" fill="#333" text-anchor="start">T1557  Adversary-in-the-Middle</text>
+<text x="42" y="1009" font-size="12.5" font-weight="400" fill="#333" text-anchor="start">T1566.002  Spearphishing Link</text>
+<text x="42" y="1030" font-size="12.5" font-weight="400" fill="#333" text-anchor="start">T1567.002  Exfiltration to Cloud Storage</text>
+<text x="42" y="1051" font-size="12.5" font-weight="400" fill="#333" text-anchor="start">T1621  MFA Request Generation</text>
+<rect x="380" y="945" width="326" height="76" rx="8" fill="#fff" stroke="#6a4ce2" stroke-width="1.5"/>
+<text x="392" y="966" font-size="13" font-weight="600" fill="#191919" text-anchor="start">LedgerLock uses</text>
+<text x="392" y="988" font-size="12.5" font-weight="400" fill="#333" text-anchor="start">T1486  Data Encrypted for Impact</text>
+<text x="392" y="1009" font-size="12.5" font-weight="400" fill="#333" text-anchor="start">T1490  Inhibit System Recovery</text>
+<rect x="730" y="945" width="326" height="76" rx="8" fill="#fff" stroke="#6a4ce2" stroke-width="1.5"/>
+<text x="742" y="966" font-size="13" font-weight="600" fill="#191919" text-anchor="start">COPPER JACKAL uses</text>
+<text x="742" y="988" font-size="12.5" font-weight="400" fill="#333" text-anchor="start">T1003.001  LSASS Memory</text>
+<text x="742" y="1009" font-size="12.5" font-weight="400" fill="#333" text-anchor="start">T1567.002  Exfiltration to Cloud Storage</text>
+<rect x="1080" y="945" width="326" height="97" rx="8" fill="#fff" stroke="#6a4ce2" stroke-width="1.5"/>
+<text x="1092" y="966" font-size="13" font-weight="600" fill="#191919" text-anchor="start">PAPER VAULT uses</text>
+<text x="1092" y="988" font-size="12.5" font-weight="400" fill="#333" text-anchor="start">T1003.001  LSASS Memory</text>
+<text x="1092" y="1009" font-size="12.5" font-weight="400" fill="#333" text-anchor="start">T1021.001  Remote Desktop Protocol</text>
+<text x="1092" y="1030" font-size="12.5" font-weight="400" fill="#333" text-anchor="start">T1567.002  Exfiltration to Cloud Storage</text>
+<rect x="1430" y="945" width="326" height="97" rx="8" fill="#fff" stroke="#6a4ce2" stroke-width="1.5"/>
+<text x="1442" y="966" font-size="13" font-weight="600" fill="#191919" text-anchor="start">VELVET HERON uses</text>
+<text x="1442" y="988" font-size="12.5" font-weight="400" fill="#333" text-anchor="start">T1053.005  Scheduled Task</text>
+<text x="1442" y="1009" font-size="12.5" font-weight="400" fill="#333" text-anchor="start">T1059.001  PowerShell</text>
+<text x="1442" y="1030" font-size="12.5" font-weight="400" fill="#333" text-anchor="start">T1566.002  Spearphishing Link</text>
+<rect x="30" y="1088" width="14" height="14" rx="3" fill="#ec4647"/>
+<text x="51" y="1100" font-size="13" font-weight="400" fill="#191919" text-anchor="start">Adversary</text>
+<rect x="162" y="1088" width="14" height="14" rx="3" fill="#257de0"/>
+<text x="183" y="1100" font-size="13" font-weight="400" fill="#191919" text-anchor="start">Indicator</text>
+<rect x="294" y="1088" width="14" height="14" rx="3" fill="#6a4ce2"/>
+<text x="315" y="1100" font-size="13" font-weight="400" fill="#191919" text-anchor="start">Vulnerability or technique</text>
+<rect x="562" y="1088" width="14" height="14" rx="3" fill="#008a17"/>
+<text x="583" y="1100" font-size="13" font-weight="400" fill="#191919" text-anchor="start">Bank asset or risk</text>
+</svg>

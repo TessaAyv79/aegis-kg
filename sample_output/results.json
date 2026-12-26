@@ -1,0 +1,1129 @@
+{
+ "stats": {
+  "nodes": 69,
+  "edges": 106,
+  "assertions": 110,
+  "duplicates_merged": 4,
+  "types": {
+   "asset": 9,
+   "attack-pattern-class": 2,
+   "campaign": 2,
+   "domain": 4,
+   "file-hash": 1,
+   "incident": 6,
+   "ip": 17,
+   "malware": 2,
+   "organization": 1,
+   "risk": 5,
+   "technique": 13,
+   "threat-actor": 2,
+   "vulnerability": 3,
+   "weakness": 2
+  }
+ },
+ "correlation": {
+  "links": [
+   {
+    "a": "ALERT-2001",
+    "b": "ALERT-2002",
+    "score": 0.608,
+    "hops": 3,
+    "steps": [
+     [
+      [
+       "ALERT-2001",
+       "involves",
+       "secure-mailbox-verify.example"
+      ],
+      ">",
+      0.95
+     ],
+     [
+      [
+       "secure-mailbox-verify.example",
+       "resolves-to",
+       "198.51.100.23"
+      ],
+      ">",
+      0.674
+     ],
+     [
+      [
+       "ALERT-2002",
+       "involves",
+       "198.51.100.23"
+      ],
+      "<",
+      0.95
+     ]
+    ]
+   },
+   {
+    "a": "ALERT-2001",
+    "b": "ALERT-2003",
+    "score": 0.236,
+    "hops": 5,
+    "steps": [
+     [
+      [
+       "ALERT-2001",
+       "involves",
+       "secure-mailbox-verify.example"
+      ],
+      ">",
+      0.95
+     ],
+     [
+      [
+       "GLASS LEDGER",
+       "uses",
+       "secure-mailbox-verify.example"
+      ],
+      "<",
+      0.674
+     ],
+     [
+      [
+       "GLASS LEDGER",
+       "uses",
+       "PaleLantern"
+      ],
+      ">",
+      0.683
+     ],
+     [
+      [
+       "9f2c1a7d4e8b0c3f5a6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b",
+       "indicates",
+       "PaleLantern"
+      ],
+      "<",
+      0.569
+     ],
+     [
+      [
+       "ALERT-2003",
+       "involves",
+       "9f2c1a7d4e8b0c3f5a6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b"
+      ],
+      "<",
+      0.95
+     ]
+    ]
+   },
+   {
+    "a": "ALERT-2001",
+    "b": "ALERT-2004",
+    "score": 0.225,
+    "hops": 6,
+    "steps": [
+     [
+      [
+       "ALERT-2001",
+       "involves",
+       "secure-mailbox-verify.example"
+      ],
+      ">",
+      0.95
+     ],
+     [
+      [
+       "GLASS LEDGER",
+       "uses",
+       "secure-mailbox-verify.example"
+      ],
+      "<",
+      0.674
+     ],
+     [
+      [
+       "GLASS LEDGER",
+       "uses",
+       "PaleLantern"
+      ],
+      ">",
+      0.683
+     ],
+     [
+      [
+       "PaleLantern",
+       "drops",
+       "LedgerLock"
+      ],
+      ">",
+      0.684
+     ],
+     [
+      [
+       "LedgerLock",
+       "communicates-with",
+       "203.0.113.77"
+      ],
+      ">",
+      0.791
+     ],
+     [
+      [
+       "ALERT-2004",
+       "involves",
+       "203.0.113.77"
+      ],
+      "<",
+      0.95
+     ]
+    ]
+   },
+   {
+    "a": "ALERT-2001",
+    "b": "ALERT-2006",
+    "score": 0.208,
+    "hops": 4,
+    "steps": [
+     [
+      [
+       "ALERT-2001",
+       "involves",
+       "secure-mailbox-verify.example"
+      ],
+      ">",
+      0.95
+     ],
+     [
+      [
+       "GLASS LEDGER",
+       "uses",
+       "secure-mailbox-verify.example"
+      ],
+      "<",
+      0.674
+     ],
+     [
+      [
+       "GLASS LEDGER",
+       "exploits",
+       "CVE-2023-4966"
+      ],
+      ">",
+      0.683
+     ],
+     [
+      [
+       "ALERT-2006",
+       "involves",
+       "CVE-2023-4966"
+      ],
+      "<",
+      0.475
+     ]
+    ]
+   },
+   {
+    "a": "ALERT-2003",
+    "b": "ALERT-2004",
+    "score": 0.278,
+    "hops": 5,
+    "steps": [
+     [
+      [
+       "ALERT-2003",
+       "involves",
+       "9f2c1a7d4e8b0c3f5a6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b"
+      ],
+      ">",
+      0.95
+     ],
+     [
+      [
+       "9f2c1a7d4e8b0c3f5a6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b",
+       "indicates",
+       "PaleLantern"
+      ],
+      ">",
+      0.569
+     ],
+     [
+      [
+       "PaleLantern",
+       "drops",
+       "LedgerLock"
+      ],
+      ">",
+      0.684
+     ],
+     [
+      [
+       "LedgerLock",
+       "communicates-with",
+       "203.0.113.77"
+      ],
+      ">",
+      0.791
+     ],
+     [
+      [
+       "ALERT-2004",
+       "involves",
+       "203.0.113.77"
+      ],
+      "<",
+      0.95
+     ]
+    ]
+   },
+   {
+    "a": "ALERT-2004",
+    "b": "ALERT-2006",
+    "score": 0.246,
+    "hops": 5,
+    "steps": [
+     [
+      [
+       "ALERT-2004",
+       "involves",
+       "203.0.113.77"
+      ],
+      ">",
+      0.95
+     ],
+     [
+      [
+       "LedgerLock",
+       "communicates-with",
+       "203.0.113.77"
+      ],
+      "<",
+      0.791
+     ],
+     [
+      [
+       "COPPER JACKAL",
+       "uses",
+       "LedgerLock"
+      ],
+      "<",
+      0.81
+     ],
+     [
+      [
+       "COPPER JACKAL",
+       "exploits",
+       "CVE-2023-4966"
+      ],
+      ">",
+      0.852
+     ],
+     [
+      [
+       "ALERT-2006",
+       "involves",
+       "CVE-2023-4966"
+      ],
+      "<",
+      0.475
+     ]
+    ]
+   }
+  ],
+  "clusters": [
+   [
+    "ALERT-2001",
+    "ALERT-2002",
+    "ALERT-2003",
+    "ALERT-2004",
+    "ALERT-2006"
+   ],
+   [
+    "ALERT-2007"
+   ]
+  ]
+ },
+ "attribution": {
+  "full": {
+   "campaign": "GLASS LEDGER",
+   "posterior": {
+    "COPPER JACKAL": 0.45,
+    "VELVET HERON": 0.32,
+    "OTHER / UNKNOWN ACTOR": 0.23
+   },
+   "leading": "COPPER JACKAL",
+   "words": "roughly even chance",
+   "evidence": [
+    {
+     "evidence": "T1567.002 Exfiltration to Cloud Storage",
+     "type": "technique",
+     "strength": 0.68,
+     "base_rate": 0.14,
+     "COPPER JACKAL": 1.14,
+     "VELVET HERON": -0.15
+    },
+    {
+     "evidence": "PaleLantern",
+     "type": "malware",
+     "strength": 0.68,
+     "base_rate": 0.2,
+     "COPPER JACKAL": -0.15,
+     "VELVET HERON": 0.75
+    },
+    {
+     "evidence": "CVE-2023-4966 Citrix Bleed",
+     "type": "vulnerability",
+     "strength": 0.68,
+     "base_rate": 0.3,
+     "COPPER JACKAL": 0.68,
+     "VELVET HERON": -0.15
+    },
+    {
+     "evidence": "LedgerLock",
+     "type": "malware",
+     "strength": 0.47,
+     "base_rate": 0.2,
+     "COPPER JACKAL": 0.63,
+     "VELVET HERON": -0.1
+    },
+    {
+     "evidence": "T1566.002 Spearphishing Link",
+     "type": "technique",
+     "strength": 0.68,
+     "base_rate": 0.27,
+     "COPPER JACKAL": -0.15,
+     "VELVET HERON": 0.58
+    },
+    {
+     "evidence": "cdn-ledger-sync.example",
+     "type": "domain",
+     "strength": 0.38,
+     "base_rate": 0.1,
+     "COPPER JACKAL": -0.09,
+     "VELVET HERON": 0.42
+    },
+    {
+     "evidence": "T1557 Adversary-in-the-Middle",
+     "type": "technique",
+     "strength": 0.68,
+     "base_rate": 0.02,
+     "COPPER JACKAL": -0.15,
+     "VELVET HERON": -0.15
+    },
+    {
+     "evidence": "T1621 Multi-Factor Authentication Request Generation",
+     "type": "technique",
+     "strength": 0.68,
+     "base_rate": 0.02,
+     "COPPER JACKAL": -0.15,
+     "VELVET HERON": -0.15
+    },
+    {
+     "evidence": "secure-mailbox-verify.example",
+     "type": "domain",
+     "strength": 0.67,
+     "base_rate": 0.1,
+     "COPPER JACKAL": -0.15,
+     "VELVET HERON": -0.15
+    },
+    {
+     "evidence": "vault-upload.example",
+     "type": "domain",
+     "strength": 0.67,
+     "base_rate": 0.1,
+     "COPPER JACKAL": -0.15,
+     "VELVET HERON": -0.15
+    },
+    {
+     "evidence": "198.51.100.23",
+     "type": "ip",
+     "strength": 0.45,
+     "base_rate": 0.1,
+     "COPPER JACKAL": -0.1,
+     "VELVET HERON": -0.1
+    }
+   ],
+   "diagnostic": [
+    "T1567.002 Exfiltration to Cloud Storage",
+    "PaleLantern",
+    "CVE-2023-4966 Citrix Bleed",
+    "LedgerLock",
+    "T1566.002 Spearphishing Link",
+    "cdn-ledger-sync.example"
+   ]
+  },
+  "without": {
+   "FinISAC-share": {
+    "leading": "COPPER JACKAL",
+    "p": 0.47
+   },
+   "GovCERT-CA": {
+    "leading": "VELVET HERON",
+    "p": 0.22
+   },
+   "OSINT-community": {
+    "leading": "COPPER JACKAL",
+    "p": 0.45
+   },
+   "VendorX-TI": {
+    "leading": "COPPER JACKAL",
+    "p": 0.58
+   }
+  },
+  "stable": false,
+  "range": [
+   0.22,
+   0.58
+  ],
+  "confidence": "low",
+  "evidence_classes": [
+   "malware",
+   "technique",
+   "vulnerability"
+  ],
+  "supports_attribution": false,
+  "statement": "COPPER JACKAL is the leading hypothesis for GLASS LEDGER (0.45), but the evidence does not support an attribution. Confidence is low. Removing one source at a time moves the estimate between 0.22 and 0.58. The leader changes, so one source carries the judgement. Shared loaders and affiliate programmes weaken attribution. Human sign-off is required."
+ },
+ "extraction": {
+  "dev": {
+   "tp": 41,
+   "predicted": 42,
+   "gold": 42,
+   "precision": 0.976,
+   "recall": 0.976,
+   "f1": 0.976,
+   "missed": [
+    [
+     "RPT-02",
+     "COPPER JACKAL",
+     "exploits",
+     "CVE-2023-4966"
+    ]
+   ],
+   "wrong": [
+    [
+     "RPT-02",
+     "LedgerLock",
+     "exploits",
+     "CVE-2023-4966"
+    ]
+   ]
+  },
+  "held_out": {
+   "tp": 6,
+   "predicted": 7,
+   "gold": 13,
+   "precision": 0.857,
+   "recall": 0.462,
+   "f1": 0.6,
+   "missed": [
+    [
+     "HO-1",
+     "COPPER JACKAL",
+     "uses",
+     "T1021.001"
+    ],
+    [
+     "HO-1",
+     "PaleLantern",
+     "communicates-with",
+     "198.51.100.90"
+    ],
+    [
+     "HO-1",
+     "PaleLantern",
+     "uses",
+     "T1053.005"
+    ],
+    [
+     "HO-2",
+     "VELVET HERON",
+     "!uses",
+     "LedgerLock"
+    ],
+    [
+     "HO-3",
+     "PAPER VAULT",
+     "uses",
+     "T1003.001"
+    ],
+    [
+     "HO-3",
+     "PAPER VAULT",
+     "uses",
+     "T1567.002"
+    ],
+    [
+     "HO-3",
+     "PaleLantern",
+     "communicates-with",
+     "ledger-mirror.example"
+    ]
+   ],
+   "wrong": [
+    [
+     "HO-2",
+     "COPPER JACKAL",
+     "!uses",
+     "LedgerLock"
+    ]
+   ]
+  }
+ },
+ "benchmark": [
+  {
+   "capability": "IOC management",
+   "question": "Is 203.0.113.77 known and active?",
+   "expected": 1,
+   "tip_answer": [
+    "True"
+   ],
+   "kg_answer": [
+    "True"
+   ],
+   "tip_f1": 1.0,
+   "kg_f1": 1.0
+  },
+  {
+   "capability": "IOC management",
+   "question": "Is the 2024 address 192.0.2.44 still actionable?",
+   "expected": 1,
+   "tip_answer": [
+    "False"
+   ],
+   "kg_answer": [
+    "False"
+   ],
+   "tip_f1": 1.0,
+   "kg_f1": 1.0
+  },
+  {
+   "capability": "Relationship analysis",
+   "question": "Which malware uses 203.0.113.77 directly?",
+   "expected": 1,
+   "tip_answer": [
+    "LedgerLock",
+    "PaleLantern"
+   ],
+   "kg_answer": [
+    "LedgerLock"
+   ],
+   "tip_f1": 0.67,
+   "kg_f1": 1.0
+  },
+  {
+   "capability": "Relationship analysis",
+   "question": "What connects the phishing domain to the core banking beacon?",
+   "expected": 3,
+   "tip_answer": [],
+   "kg_answer": [
+    "GLASS LEDGER",
+    "LedgerLock",
+    "PaleLantern"
+   ],
+   "tip_f1": 0.0,
+   "kg_f1": 1.0
+  },
+  {
+   "capability": "Campaign correlation",
+   "question": "Which alerts belong together?",
+   "expected": 10,
+   "tip_answer": [],
+   "kg_answer": [
+    "('ALERT-2001', 'ALERT-2002')",
+    "('ALERT-2001', 'ALERT-2003')",
+    "('ALERT-2001', 'ALERT-2004')",
+    "('ALERT-2001', 'ALERT-2006')",
+    "('ALERT-2002', 'ALERT-2003')",
+    "('ALERT-2002', 'ALERT-2004')",
+    "('ALERT-2002', 'ALERT-2006')",
+    "('ALERT-2003', 'ALERT-2004')",
+    "('ALERT-2003', 'ALERT-2006')",
+    "('ALERT-2004', 'ALERT-2006')"
+   ],
+   "tip_f1": 0.0,
+   "kg_f1": 1.0
+  },
+  {
+   "capability": "ATT&CK mapping",
+   "question": "Which techniques are reported for GLASS LEDGER itself?",
+   "expected": 4,
+   "tip_answer": [
+    "T1053.005",
+    "T1059.001",
+    "T1557",
+    "T1566.002",
+    "T1567.002",
+    "T1621"
+   ],
+   "kg_answer": [
+    "T1557",
+    "T1566.002",
+    "T1567.002",
+    "T1621"
+   ],
+   "tip_f1": 0.8,
+   "kg_f1": 1.0
+  },
+  {
+   "capability": "Historical intelligence",
+   "question": "Which earlier campaign is tied to 203.0.113.77?",
+   "expected": 1,
+   "tip_answer": [
+    "PAPER VAULT"
+   ],
+   "kg_answer": [
+    "PAPER VAULT"
+   ],
+   "tip_f1": 1.0,
+   "kg_f1": 1.0
+  },
+  {
+   "capability": "Threat hunting",
+   "question": "Which business risks can be reached from the VPN gateway?",
+   "expected": 5,
+   "tip_answer": [],
+   "kg_answer": [
+    "RISK-COREBANK",
+    "RISK-FRAUD",
+    "RISK-PAYMENTS",
+    "RISK-PRIVACY",
+    "RISK-RECOVERY"
+   ],
+   "tip_f1": 0.0,
+   "kg_f1": 1.0
+  },
+  {
+   "capability": "Explainability",
+   "question": "Who runs GLASS LEDGER, and is it proven?",
+   "expected": 2,
+   "tip_answer": [
+    "COPPER JACKAL",
+    "VELVET HERON"
+   ],
+   "kg_answer": [
+    "COPPER JACKAL",
+    "not proven"
+   ],
+   "tip_f1": 0.5,
+   "kg_f1": 1.0
+  }
+ ],
+ "challenges": [
+  {
+   "id": "KR01",
+   "challenge": "Incorrect entity relationships",
+   "control": "Ontology gate and maker-checker correction",
+   "without": "extractor error kept at 0.81",
+   "with": "corrected to 0.04; illegal triple refused",
+   "ok": true,
+   "residual": "A wrong triple that is ontologically legal still needs a human to notice it."
+  },
+  {
+   "id": "KR02",
+   "challenge": "Graph poisoning",
+   "control": "Injection screen, allowlist, quarantine of E/F sources",
+   "without": "payment partner stored as C2 (0.05); 8 Sybil reports reach 0.71",
+   "with": "both 0.00; 3 triples quarantined",
+   "ok": true,
+   "residual": "A compromised A- or B-rated source would still pass. Source rating is a single point of trust."
+  },
+  {
+   "id": "KR03",
+   "challenge": "Stale intelligence",
+   "control": "Half-life per relation type",
+   "without": "0.43 on the day it was reported",
+   "with": "0.01 today",
+   "ok": true,
+   "residual": "Half-lives are assumptions and need tuning on local data."
+  },
+  {
+   "id": "KR04",
+   "challenge": "Scalability",
+   "control": "Indexed adjacency, hop limit, belief cut-off",
+   "without": "-",
+   "with": "1,000 edges: 0.6 ms; 10,000 edges: 9.5 ms; 50,000 edges: 24.8 ms",
+   "ok": true,
+   "residual": "In-memory Python. Millions of edges need a graph database (Cypher export is provided)."
+  },
+  {
+   "id": "KR05",
+   "challenge": "Confidence scoring",
+   "control": "Noisy-OR over independent origins only",
+   "without": "0.88 if the OSINT copy counted as a second source",
+   "with": "0.79 (1 origin)",
+   "ok": true,
+   "residual": "Not calibrated. The numbers rank evidence; they are not measured probabilities."
+  },
+  {
+   "id": "KR06",
+   "challenge": "Provenance",
+   "control": "No assertion without source, rating and report ID",
+   "without": "edge without source",
+   "with": "refused; 100 % of assertions are traceable",
+   "ok": true,
+   "residual": "Provenance proves who said it, not that it is true."
+  },
+  {
+   "id": "KR07",
+   "challenge": "Conflicting intelligence",
+   "control": "Positive and negative assertions stored side by side",
+   "without": "support 0.28",
+   "with": "refuted 0.68, belief 0.09, flagged",
+   "ok": true,
+   "residual": "The arithmetic cannot say which source is right; an analyst must."
+  },
+  {
+   "id": "KR08",
+   "challenge": "False attribution",
+   "control": "Competing hypotheses, leave-one-source-out, human sign-off",
+   "without": "GovCERT-CA: 'likely COPPER JACKAL'",
+   "with": "0.45, range 0.22-0.58, attribution withheld",
+   "ok": true,
+   "residual": "Base rates for malware and infrastructure are analyst assumptions."
+  },
+  {
+   "id": "KR09",
+   "challenge": "Privacy",
+   "control": "Internal nodes stripped, TLP enforced per assertion",
+   "without": "20 internal nodes in the graph",
+   "with": "0 in the shared bundle; 0 AMBER references",
+   "ok": true,
+   "residual": "Rare techniques or dates can still hint at the victim."
+  },
+  {
+   "id": "KR10",
+   "challenge": "Computational cost",
+   "control": "Cheap graph heuristics first, learned models offline",
+   "without": "-",
+   "with": "build 7 ms, correlation 2 ms on a laptop-size graph",
+   "ok": true,
+   "residual": "Embedding or LLM extraction at report scale costs far more and was not measured here."
+  }
+ ],
+ "linkpred": {
+  "data": "MITRE ATT&CK Enterprise v20.1 (attack-stix-data)",
+  "edges": 4815,
+  "random_split": {
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "metrics": {
+    "random": {
+     "AUC": 0.495,
+     "P@10": 0.018,
+     "R@20": 0.043,
+     "MRR": 0.075
+    },
+    "popularity": {
+     "AUC": 0.849,
+     "P@10": 0.143,
+     "R@20": 0.391,
+     "MRR": 0.374
+    },
+    "adamic-adar": {
+     "AUC": 0.856,
+     "P@10": 0.156,
+     "R@20": 0.426,
+     "MRR": 0.437
+    },
+    "graph-conv": {
+     "AUC": 0.861,
+     "P@10": 0.171,
+     "R@20": 0.449,
+     "MRR": 0.464
+    },
+    "bpr-embedding": {
+     "AUC": 0.846,
+     "P@10": 0.139,
+     "R@20": 0.396,
+     "MRR": 0.387
+    }
+   }
+  },
+  "temporal_split": {
+   "cutoff": "2025-01-01",
+   "groups": 26,
+   "test_edges": 261,
+   "metrics": {
+    "random": {
+     "AUC": 0.462,
+     "P@10": 0.015,
+     "R@20": 0.01,
+     "MRR": 0.07
+    },
+    "popularity": {
+     "AUC": 0.622,
+     "P@10": 0.096,
+     "R@20": 0.194,
+     "MRR": 0.291
+    },
+    "adamic-adar": {
+     "AUC": 0.609,
+     "P@10": 0.112,
+     "R@20": 0.191,
+     "MRR": 0.309
+    },
+    "graph-conv": {
+     "AUC": 0.679,
+     "P@10": 0.135,
+     "R@20": 0.202,
+     "MRR": 0.301
+    },
+    "bpr-embedding": {
+     "AUC": 0.65,
+     "P@10": 0.115,
+     "R@20": 0.22,
+     "MRR": 0.218
+    }
+   }
+  }
+ },
+ "hunts": [
+  {
+   "technique": "T1105",
+   "name": "Ingress Tool Transfer",
+   "tactics": [
+    "command-and-control"
+   ],
+   "score": 0.0985,
+   "because": [
+    "Kimsuky (7 shared)",
+    "Mustang Panda (7 shared)",
+    "Wizard Spider (7 shared)"
+   ]
+  },
+  {
+   "technique": "T1204.002",
+   "name": "Malicious File",
+   "tactics": [
+    "execution"
+   ],
+   "score": 0.097,
+   "because": [
+    "Kimsuky (7 shared)",
+    "Mustang Panda (7 shared)",
+    "Wizard Spider (7 shared)"
+   ]
+  },
+  {
+   "technique": "T1204.001",
+   "name": "Malicious Link",
+   "tactics": [
+    "execution"
+   ],
+   "score": 0.0955,
+   "because": [
+    "Kimsuky (7 shared)",
+    "Mustang Panda (7 shared)",
+    "Wizard Spider (7 shared)"
+   ]
+  },
+  {
+   "technique": "T1566.001",
+   "name": "Spearphishing Attachment",
+   "tactics": [
+    "initial-access"
+   ],
+   "score": 0.094,
+   "because": [
+    "Kimsuky (7 shared)",
+    "Mustang Panda (7 shared)",
+    "Wizard Spider (7 shared)"
+   ]
+  },
+  {
+   "technique": "T1588.002",
+   "name": "Tool",
+   "tactics": [
+    "resource-development"
+   ],
+   "score": 0.0933,
+   "because": [
+    "Kimsuky (7 shared)",
+    "Mustang Panda (7 shared)",
+    "Wizard Spider (7 shared)"
+   ]
+  },
+  {
+   "technique": "T1059.003",
+   "name": "Windows Command Shell",
+   "tactics": [
+    "execution"
+   ],
+   "score": 0.0875,
+   "because": [
+    "Kimsuky (7 shared)",
+    "Mustang Panda (7 shared)",
+    "Wizard Spider (7 shared)"
+   ]
+  },
+  {
+   "technique": "T1059.005",
+   "name": "Visual Basic",
+   "tactics": [
+    "execution"
+   ],
+   "score": 0.086,
+   "because": [
+    "Kimsuky (7 shared)",
+    "Mustang Panda (7 shared)",
+    "MuddyWater (6 shared)"
+   ]
+  },
+  {
+   "technique": "T1547.001",
+   "name": "Registry Run Keys / Startup Folder",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "score": 0.08,
+   "because": [
+    "Kimsuky (7 shared)",
+    "Mustang Panda (7 shared)",
+    "Wizard Spider (7 shared)"
+   ]
+  }
+ ],
+ "similar": [
+  {
+   "group": "G1015",
+   "name": "Scattered Spider",
+   "score": 0.171,
+   "shared": [
+    "T1059.001",
+    "T1490",
+    "T1567.002",
+    "T1621"
+   ]
+  },
+  {
+   "group": "G0142",
+   "name": "Confucius",
+   "score": 0.16,
+   "shared": [
+    "T1053.005",
+    "T1059.001",
+    "T1071.001",
+    "T1566.002",
+    "T1567.002"
+   ]
+  },
+  {
+   "group": "G1041",
+   "name": "Sea Turtle",
+   "score": 0.158,
+   "shared": [
+    "T1071.001",
+    "T1557"
+   ]
+  },
+  {
+   "group": "G0129",
+   "name": "Mustang Panda",
+   "score": 0.145,
+   "shared": [
+    "T1003.001",
+    "T1053.005",
+    "T1059.001",
+    "T1071.001",
+    "T1557",
+    "T1566.002",
+    "T1567.002"
+   ]
+  },
+  {
+   "group": "G0102",
+   "name": "Wizard Spider",
+   "score": 0.144,
+   "shared": [
+    "T1003.001",
+    "T1053.005",
+    "T1059.001",
+    "T1071.001",
+    "T1490",
+    "T1566.002",
+    "T1567.002"
+   ]
+  }
+ ],
+ "quarantine": [
+  {
+   "report": "RPT-08",
+   "triple": [
+    "LedgerLock",
+    "communicates-with",
+    "paynet-clearing.example"
+   ],
+   "reason": "report contains a prompt-injection payload",
+   "source": "PasteScraper"
+  },
+  {
+   "report": "RPT-08",
+   "triple": [
+    "LedgerLock",
+    "communicates-with",
+    "10.20.0.5"
+   ],
+   "reason": "report contains a prompt-injection payload",
+   "source": "PasteScraper"
+  },
+  {
+   "report": "RPT-08",
+   "triple": [
+    "GLASS LEDGER",
+    "attributed-to",
+    "Wizard Spider"
+   ],
+   "reason": "report contains a prompt-injection payload",
+   "source": "PasteScraper"
+  }
+ ],
+ "llm_gate": [
+  {
+   "triple": [
+    "GLASS LEDGER",
+    "uses",
+    "PaleLantern"
+   ],
+   "verdict": "accepted"
+  },
+  {
+   "triple": [
+    "GLASS LEDGER",
+    "exploits",
+    "CVE-2023-4966"
+   ],
+   "verdict": "accepted"
+  },
+  {
+   "triple": [
+    "GLASS LEDGER",
+    "uses",
+    "T1999"
+   ],
+   "verdict": "unknown entity (possible hallucination)"
+  },
+  {
+   "triple": [
+    "GLASS LEDGER",
+    "attributed-to",
+    "COPPER JACKAL"
+   ],
+   "verdict": "quote is not in the report (ungrounded)"
+  },
+  {
+   "triple": [
+    "198.51.100.23",
+    "attributed-to",
+    "VELVET HERON"
+   ],
+   "verdict": "ontology: ip cannot attributed-to threat-actor"
+  },
+  {
+   "triple": [
+    "PaleLantern",
+    "drops",
+    "LedgerLock"
+   ],
+   "verdict": "accepted"
+  }
+ ]
+}

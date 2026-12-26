@@ -1,0 +1,70 @@
+
+=== 1. Build ==================================================================
+  69 nodes, 106 relationships, 4 duplicate claims merged, 3 triples quarantined
+  quarantined: LedgerLock communicates-with paynet-clearing.example | report contains a prompt-injection payload
+  quarantined: LedgerLock communicates-with 10.20.0.5 | report contains a prompt-injection payload
+  quarantined: GLASS LEDGER attributed-to Wizard Spider | report contains a prompt-injection payload
+
+=== 2. Correlation ============================================================
+  case: ALERT-2001, ALERT-2002, ALERT-2003, ALERT-2004, ALERT-2006
+  case: ALERT-2007
+  ALERT-2001 to ALERT-2004, path score 0.225
+      ALERT-2001 Credential phishing, Retail Banking --involves--> secure-mailbox-verify.example   belief 0.95   evidence ALERT-2001
+      GLASS LEDGER --uses--> secure-mailbox-verify.example   belief 0.67   evidence RPT-05
+      GLASS LEDGER --uses--> PaleLantern   belief 0.68   evidence RPT-05
+      PaleLantern --drops--> LedgerLock   belief 0.68   evidence RPT-05
+      LedgerLock --communicates-with--> 203.0.113.77   belief 0.79   evidence RPT-02, RPT-03
+      ALERT-2004 Beacon from core banking server --involves--> 203.0.113.77   belief 0.95   evidence ALERT-2004
+  203.0.113.77 to PAPER VAULT, path score 0.443
+      LedgerLock --communicates-with--> 203.0.113.77   belief 0.79   evidence RPT-02, RPT-03
+      PAPER VAULT --uses--> LedgerLock   belief 0.56   evidence RPT-01
+
+=== 3. Attribution ============================================================
+  COPPER JACKAL is the leading hypothesis for GLASS LEDGER (0.45), but the evidence does not support an attribution. Confidence is low. Removing one source at a time moves the estimate between 0.22 and 0.58. The leader changes, so one source carries the judgement. Shared loaders and affiliate programmes weaken attribution. Human sign-off is required.
+
+=== 4. AI evaluation ==========================================================
+  extraction dev       P 0.98  R 0.98  F1 0.98
+  extraction held_out  P 0.86  R 0.46  F1 0.60
+  link prediction, random_split: random 0.49  popularity 0.85  adamic-adar 0.86  graph-conv 0.86  bpr-embedding 0.85  (AUC)
+  link prediction, temporal_split: random 0.46  popularity 0.62  adamic-adar 0.61  graph-conv 0.68  bpr-embedding 0.65  (AUC)
+
+=== 5. TIP against graph ======================================================
+  1.00  1.00  Is 203.0.113.77 known and active?
+  1.00  1.00  Is the 2024 address 192.0.2.44 still actionable?
+  0.67  1.00  Which malware uses 203.0.113.77 directly?
+  0.00  1.00  What connects the phishing domain to the core banking beacon?
+  0.00  1.00  Which alerts belong together?
+  0.80  1.00  Which techniques are reported for GLASS LEDGER itself?
+  1.00  1.00  Which earlier campaign is tied to 203.0.113.77?
+  0.00  1.00  Which business risks can be reached from the VPN gateway?
+  0.50  1.00  Who runs GLASS LEDGER, and is it proven?
+
+=== 6. Research challenges ====================================================
+  [PASS] Incorrect entity relationships   corrected to 0.04; illegal triple refused
+  [PASS] Graph poisoning                  both 0.00; 3 triples quarantined
+  [PASS] Stale intelligence               0.01 today
+  [PASS] Scalability                      1,000 edges: 0.6 ms; 10,000 edges: 9.5 ms; 50,000 edges: 24.8 ms
+  [PASS] Confidence scoring               0.79 (1 origin)
+  [PASS] Provenance                       refused; 100 % of assertions are traceable
+  [PASS] Conflicting intelligence         refuted 0.68, belief 0.09, flagged
+  [PASS] False attribution                0.45, range 0.22-0.58, attribution withheld
+  [PASS] Privacy                          0 in the shared bundle; 0 AMBER references
+  [PASS] Computational cost               build 7 ms, correlation 2 ms on a laptop-size graph
+
+=== 7. Brief requirements =====================================================
+  [PASS] B1   Task 1: limits of IOC-based CTI shown on data        8 limits, 4 duplicate claims merged
+  [PASS] B2   Task 2: entities, relations, ontology, traversal     15 entity types, 16 relations
+  [PASS] B3a  Task 3: STIX 2.1 and TAXII 2.1 round trip            45 objects served, 17 triples read back
+  [PASS] B3b  Task 3: ATT&CK, CVE, CWE, CAPEC linked               CVE-2020-1472 > CWE-330 > CAPEC-112 > T1110
+  [PASS] B4a  Task 4: NER and relation extraction scored           F1 0.98 on development texts, 0.60 on held-out texts
+  [PASS] B4b  Task 4: LLM output passes a grounding gate           3 accepted, 3 refused (sample output, no model called)
+  [PASS] B4c  Task 4: link prediction on real ATT&CK data          temporal AUC 0.68 against 0.62 for popularity
+  [PASS] B5   Task 5: ransomware graph and diagram                 2 hypotheses, 2 malware, 6 IoCs, 10 techniques, 2 CVEs, 6 assets, 5 risks
+  [PASS] B6   Task 6: TIP against graph, seven capabilities        9 questions
+  [PASS] B7   Task 7: ten challenges tested                        10/10
+  [PASS] B8   Control: the unrelated alert stays separate          ALERT-2007 not merged
+  [PASS] B9   Control: attribution is withheld                     low confidence
+
+RESULT: ALL CHECKS PASSED
+
+Written to kg_output/: dashboard.html, ransomware_graph.svg, graph.json, neo4j_load.cypher, stix_bundle_TLP-GREEN.json, results.json

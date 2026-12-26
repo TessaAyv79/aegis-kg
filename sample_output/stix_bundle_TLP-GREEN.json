@@ -1,0 +1,838 @@
+{
+ "type": "bundle",
+ "id": "bundle--96ae2b8e-1622-5a94-b98c-6d12bea342c6",
+ "objects": [
+  {
+   "type": "identity",
+   "id": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "name": "Canadian financial institution (anonymised)",
+   "identity_class": "organization",
+   "sectors": [
+    "financial-services"
+   ]
+  },
+  {
+   "type": "marking-definition",
+   "spec_version": "2.1",
+   "id": "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9",
+   "created": "2017-01-20T00:00:00.000Z",
+   "definition_type": "tlp",
+   "name": "TLP:WHITE",
+   "definition": {
+    "tlp": "white"
+   }
+  },
+  {
+   "type": "marking-definition",
+   "spec_version": "2.1",
+   "id": "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da",
+   "created": "2017-01-20T00:00:00.000Z",
+   "definition_type": "tlp",
+   "name": "TLP:GREEN",
+   "definition": {
+    "tlp": "green"
+   }
+  },
+  {
+   "type": "threat-actor",
+   "id": "threat-actor--90d94ffe-b560-5d79-8335-f0b544b79d81",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "COPPER JACKAL",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "aliases": [
+    "CJ-Affiliates",
+    "Copper Jackal"
+   ]
+  },
+  {
+   "type": "malware",
+   "id": "malware--e83b0b14-87c3-5d54-b254-0822c63b0a94",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "LedgerLock",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "aliases": [
+    "LLock",
+    "Ledger Lock"
+   ],
+   "is_family": true
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--8b0da92f-ee32-5afd-ae0d-124612e9fc67",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--90d94ffe-b560-5d79-8335-f0b544b79d81",
+   "target_ref": "malware--e83b0b14-87c3-5d54-b254-0822c63b0a94",
+   "confidence": 81,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "GovCERT-CA",
+     "description": "report RPT-02"
+    },
+    {
+     "source_name": "OSINT-community",
+     "description": "report RPT-03"
+    }
+   ]
+  },
+  {
+   "type": "ipv4-addr",
+   "spec_version": "2.1",
+   "id": "ipv4-addr--7413ddce-a9e8-55d7-b915-129c50abc215",
+   "value": "203.0.113.77"
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--d0e64b81-0b4f-57ab-92fa-877a20685a93",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "communicates-with",
+   "source_ref": "malware--e83b0b14-87c3-5d54-b254-0822c63b0a94",
+   "target_ref": "ipv4-addr--7413ddce-a9e8-55d7-b915-129c50abc215",
+   "confidence": 79,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "GovCERT-CA",
+     "description": "report RPT-02"
+    },
+    {
+     "source_name": "OSINT-community",
+     "description": "report RPT-03"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--49377402-5214-5e7d-ba49-93f47b2ffa4a",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "203.0.113.77",
+   "pattern": "[ipv4-addr:value = '203.0.113.77']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T00:00:00.000Z",
+   "valid_until": "2027-06-08T00:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 79,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--d1c0d912-c310-564c-9ab9-6c9373500d86",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--49377402-5214-5e7d-ba49-93f47b2ffa4a",
+   "target_ref": "malware--e83b0b14-87c3-5d54-b254-0822c63b0a94",
+   "confidence": 79,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "GovCERT-CA",
+     "description": "report RPT-02"
+    },
+    {
+     "source_name": "OSINT-community",
+     "description": "report RPT-03"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "id": "attack-pattern--ab78b20d-2089-5e3d-b4e9-fc475c95a142",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "Data Encrypted for Impact",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1486",
+     "url": "https://attack.mitre.org/techniques/T1486"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--95f5104e-ee63-5ffb-b6b1-263a09d74d0a",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "uses",
+   "source_ref": "malware--e83b0b14-87c3-5d54-b254-0822c63b0a94",
+   "target_ref": "attack-pattern--ab78b20d-2089-5e3d-b4e9-fc475c95a142",
+   "confidence": 81,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "GovCERT-CA",
+     "description": "report RPT-02"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "id": "attack-pattern--c8b154f9-c406-53b9-b264-a8e1a640e473",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "Inhibit System Recovery",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1490",
+     "url": "https://attack.mitre.org/techniques/T1490"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--f529b374-f7af-53b7-b9ae-e67644226a63",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "uses",
+   "source_ref": "malware--e83b0b14-87c3-5d54-b254-0822c63b0a94",
+   "target_ref": "attack-pattern--c8b154f9-c406-53b9-b264-a8e1a640e473",
+   "confidence": 81,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "GovCERT-CA",
+     "description": "report RPT-02"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "id": "attack-pattern--fb3f770e-1f72-539c-83b1-0cbb7d61227b",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "LSASS Memory",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1003.001",
+     "url": "https://attack.mitre.org/techniques/T1003/001"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--d2e55e43-9799-52b9-b6f2-a0521da5da9c",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--90d94ffe-b560-5d79-8335-f0b544b79d81",
+   "target_ref": "attack-pattern--fb3f770e-1f72-539c-83b1-0cbb7d61227b",
+   "confidence": 81,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "GovCERT-CA",
+     "description": "report RPT-02"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "id": "attack-pattern--a74cfee4-ebb1-5af2-a116-378584b939b1",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "Exfiltration to Cloud Storage",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1567.002",
+     "url": "https://attack.mitre.org/techniques/T1567/002"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--0bc63068-f0f4-56a8-8ae7-ee2279d9e813",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--90d94ffe-b560-5d79-8335-f0b544b79d81",
+   "target_ref": "attack-pattern--a74cfee4-ebb1-5af2-a116-378584b939b1",
+   "confidence": 81,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "external_references": [
+    {
+     "source_name": "GovCERT-CA",
+     "description": "report RPT-02"
+    }
+   ]
+  },
+  {
+   "type": "threat-actor",
+   "id": "threat-actor--4836cd87-defa-51b8-8818-6ce52ea92aae",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "VELVET HERON",
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "aliases": [
+    "Velvet Heron"
+   ]
+  },
+  {
+   "type": "malware",
+   "id": "malware--2108262c-21ad-5088-be52-36146c5aac55",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "PaleLantern",
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "aliases": [
+    "Pale Lantern"
+   ],
+   "is_family": true
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--0b0f94f8-6561-55b0-a3af-f6cbefcc3f77",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--4836cd87-defa-51b8-8818-6ce52ea92aae",
+   "target_ref": "malware--2108262c-21ad-5088-be52-36146c5aac55",
+   "confidence": 57,
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "VendorX-TI",
+     "description": "report RPT-04"
+    }
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--e9d3aeb1-afdd-5a49-8d21-3e38a6b96dcd",
+   "value": "cdn-ledger-sync.example"
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--0ab92e5c-3cac-5b75-8fb2-3ab18afa2418",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "communicates-with",
+   "source_ref": "malware--2108262c-21ad-5088-be52-36146c5aac55",
+   "target_ref": "domain-name--e9d3aeb1-afdd-5a49-8d21-3e38a6b96dcd",
+   "confidence": 56,
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "VendorX-TI",
+     "description": "report RPT-04"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--fc98edc3-65c0-5d93-aa82-051901227a19",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "cdn-ledger-sync.example",
+   "pattern": "[domain-name:value = 'cdn-ledger-sync.example']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T00:00:00.000Z",
+   "valid_until": "2027-06-09T00:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 56,
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--575d28f5-61b1-50be-be45-dfcdd7e941ac",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--fc98edc3-65c0-5d93-aa82-051901227a19",
+   "target_ref": "malware--2108262c-21ad-5088-be52-36146c5aac55",
+   "confidence": 56,
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "VendorX-TI",
+     "description": "report RPT-04"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--73ab1a8a-810f-570a-87ef-99d53ca01993",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "resolves-to",
+   "source_ref": "domain-name--e9d3aeb1-afdd-5a49-8d21-3e38a6b96dcd",
+   "target_ref": "ipv4-addr--7413ddce-a9e8-55d7-b915-129c50abc215",
+   "confidence": 56,
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "VendorX-TI",
+     "description": "report RPT-04"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "id": "attack-pattern--db5ee270-351c-551d-98b1-df83f0cca2c1",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "Spearphishing Link",
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1566.002",
+     "url": "https://attack.mitre.org/techniques/T1566/002"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--8d4f2fc4-1bb5-5d04-b334-67b9ece1a1f5",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--4836cd87-defa-51b8-8818-6ce52ea92aae",
+   "target_ref": "attack-pattern--db5ee270-351c-551d-98b1-df83f0cca2c1",
+   "confidence": 57,
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "VendorX-TI",
+     "description": "report RPT-04"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "id": "attack-pattern--0902cec5-8bfe-562b-a6de-4274ae037e70",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "PowerShell",
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1059.001",
+     "url": "https://attack.mitre.org/techniques/T1059/001"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--ce848dd7-953f-5d4f-8e6a-c22c42c1838f",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--4836cd87-defa-51b8-8818-6ce52ea92aae",
+   "target_ref": "attack-pattern--0902cec5-8bfe-562b-a6de-4274ae037e70",
+   "confidence": 57,
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "VendorX-TI",
+     "description": "report RPT-04"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "id": "attack-pattern--01e57e82-2bf8-5f88-9360-d632b73fa2ff",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "Scheduled Task",
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1053.005",
+     "url": "https://attack.mitre.org/techniques/T1053/005"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--ac0c08cc-d388-51f9-a6d3-617d3ff46700",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--4836cd87-defa-51b8-8818-6ce52ea92aae",
+   "target_ref": "attack-pattern--01e57e82-2bf8-5f88-9360-d632b73fa2ff",
+   "confidence": 57,
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "VendorX-TI",
+     "description": "report RPT-04"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--ac3ea840-0813-58d7-bcd6-9a472e56bf75",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "9f2c1a7d4e8b0c3f5a6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b",
+   "pattern": "[file:hashes.'SHA-256' = '9f2c1a7d4e8b0c3f5a6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T00:00:00.000Z",
+   "valid_until": "2030-12-10T00:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 57,
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--7b6fadc8-2968-5168-afba-e0fc4ec16d6e",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--ac3ea840-0813-58d7-bcd6-9a472e56bf75",
+   "target_ref": "malware--2108262c-21ad-5088-be52-36146c5aac55",
+   "confidence": 57,
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "VendorX-TI",
+     "description": "report RPT-04"
+    }
+   ]
+  },
+  {
+   "type": "campaign",
+   "id": "campaign--f3524a82-8bd2-5e3d-a6d5-cfccf3d74503",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "GLASS LEDGER",
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "aliases": [
+    "Glass Ledger",
+    "OP-GLASS-LEDGER"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--df0a0bc8-f2f1-5e28-b0ef-2338d4a97fb3",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "attributed-to",
+   "source_ref": "campaign--f3524a82-8bd2-5e3d-a6d5-cfccf3d74503",
+   "target_ref": "threat-actor--90d94ffe-b560-5d79-8335-f0b544b79d81",
+   "confidence": 57,
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "GovCERT-CA",
+     "description": "report RPT-06"
+    }
+   ]
+  },
+  {
+   "type": "infrastructure",
+   "id": "infrastructure--97b5e20b-0d34-55f5-aeb5-7c45261f74e4",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "GLASS LEDGER infrastructure: vault-upload.example",
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--bd7922d2-e8cb-5bb1-9c78-18bef6c9065b",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "uses",
+   "source_ref": "campaign--f3524a82-8bd2-5e3d-a6d5-cfccf3d74503",
+   "target_ref": "infrastructure--97b5e20b-0d34-55f5-aeb5-7c45261f74e4",
+   "confidence": 67,
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "GovCERT-CA",
+     "description": "report RPT-06"
+    }
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--0c19fd9f-8328-5842-a982-e3ca10eb1fdb",
+   "value": "vault-upload.example"
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--ed4c5ba7-a2a6-596a-9a57-1dc9f1dab897",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "consists-of",
+   "source_ref": "infrastructure--97b5e20b-0d34-55f5-aeb5-7c45261f74e4",
+   "target_ref": "domain-name--0c19fd9f-8328-5842-a982-e3ca10eb1fdb",
+   "confidence": 67,
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "GovCERT-CA",
+     "description": "report RPT-06"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "id": "indicator--85a80006-5079-5080-83a3-76708764143c",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "vault-upload.example",
+   "pattern": "[domain-name:value = 'vault-upload.example']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-14T00:00:00.000Z",
+   "valid_until": "2027-06-12T00:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 67,
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--e2d73c76-3506-5401-822a-1b7c2df9bc8a",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--85a80006-5079-5080-83a3-76708764143c",
+   "target_ref": "campaign--f3524a82-8bd2-5e3d-a6d5-cfccf3d74503",
+   "confidence": 67,
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "GovCERT-CA",
+     "description": "report RPT-06"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--1077030a-21b0-5a91-8576-782785b40df9",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "uses",
+   "source_ref": "campaign--f3524a82-8bd2-5e3d-a6d5-cfccf3d74503",
+   "target_ref": "attack-pattern--a74cfee4-ebb1-5af2-a116-378584b939b1",
+   "confidence": 68,
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "GovCERT-CA",
+     "description": "report RPT-06"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "id": "vulnerability--144851df-b065-5170-bd55-c7f7bdb492a2",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "name": "CVE-2023-4966",
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2023-4966"
+    },
+    {
+     "source_name": "cwe",
+     "external_id": "CWE-119"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "id": "relationship--1fbf448e-3d60-51f0-b7fe-31ed4262cef5",
+   "spec_version": "2.1",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "created_by_ref": "identity--ee2046af-f52d-5282-a7f4-aa18d9f82af7",
+   "relationship_type": "targets",
+   "source_ref": "threat-actor--90d94ffe-b560-5d79-8335-f0b544b79d81",
+   "target_ref": "vulnerability--144851df-b065-5170-bd55-c7f7bdb492a2",
+   "confidence": 85,
+   "object_marking_refs": [
+    "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+   ],
+   "external_references": [
+    {
+     "source_name": "GovCERT-CA",
+     "description": "report CORR-01"
+    }
+   ]
+  }
+ ]
+}

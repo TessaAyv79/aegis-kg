@@ -1,0 +1,3071 @@
+{
+ "as_of": "2026-12-16",
+ "nodes": [
+  {
+   "id": "Northbridge Financial",
+   "type": "organization",
+   "name": "",
+   "aliases": [
+    "Northbridge"
+   ],
+   "props": {}
+  },
+  {
+   "id": "VPN-GW-01",
+   "type": "asset",
+   "name": "",
+   "aliases": [],
+   "props": {
+    "kind": "appliance",
+    "role": "Remote access gateway (NetScaler ADC/Gateway)",
+    "criticality": 4,
+    "crown_jewel": false,
+    "internet_facing": true
+   }
+  },
+  {
+   "id": "MAIL-GW-01",
+   "type": "asset",
+   "name": "",
+   "aliases": [],
+   "props": {
+    "kind": "appliance",
+    "role": "Secure email gateway",
+    "criticality": 3,
+    "crown_jewel": false,
+    "internet_facing": true
+   }
+  },
+  {
+   "id": "WS-RET-0142",
+   "type": "asset",
+   "name": "",
+   "aliases": [],
+   "props": {
+    "kind": "workstation",
+    "role": "Retail Banking workstation",
+    "criticality": 2,
+    "crown_jewel": false,
+    "internet_facing": false
+   }
+  },
+  {
+   "id": "WS-TRS-0007",
+   "type": "asset",
+   "name": "",
+   "aliases": [],
+   "props": {
+    "kind": "workstation",
+    "role": "Treasury workstation",
+    "criticality": 4,
+    "crown_jewel": false,
+    "internet_facing": false
+   }
+  },
+  {
+   "id": "PRN-SRV-03",
+   "type": "asset",
+   "name": "",
+   "aliases": [],
+   "props": {
+    "kind": "server",
+    "role": "Internal print server",
+    "criticality": 1,
+    "crown_jewel": false,
+    "internet_facing": false
+   }
+  },
+  {
+   "id": "DC-01",
+   "type": "asset",
+   "name": "",
+   "aliases": [],
+   "props": {
+    "kind": "server",
+    "role": "Active Directory domain controller",
+    "criticality": 5,
+    "crown_jewel": true,
+    "internet_facing": false
+   }
+  },
+  {
+   "id": "BKP-SRV-01",
+   "type": "asset",
+   "name": "",
+   "aliases": [],
+   "props": {
+    "kind": "server",
+    "role": "Backup server",
+    "criticality": 4,
+    "crown_jewel": false,
+    "internet_facing": false
+   }
+  },
+  {
+   "id": "CBS-APP-01",
+   "type": "asset",
+   "name": "",
+   "aliases": [],
+   "props": {
+    "kind": "server",
+    "role": "Core banking application server",
+    "criticality": 5,
+    "crown_jewel": true,
+    "internet_facing": false
+   }
+  },
+  {
+   "id": "SWIFT-GW-01",
+   "type": "asset",
+   "name": "",
+   "aliases": [],
+   "props": {
+    "kind": "server",
+    "role": "SWIFT messaging gateway",
+    "criticality": 5,
+    "crown_jewel": true,
+    "internet_facing": false
+   }
+  },
+  {
+   "id": "RISK-PAYMENTS",
+   "type": "risk",
+   "name": "Payment and SWIFT outage",
+   "aliases": [],
+   "props": {
+    "impact": 5
+   }
+  },
+  {
+   "id": "RISK-COREBANK",
+   "type": "risk",
+   "name": "Core banking unavailable",
+   "aliases": [],
+   "props": {
+    "impact": 5
+   }
+  },
+  {
+   "id": "RISK-RECOVERY",
+   "type": "risk",
+   "name": "Backups destroyed, longer recovery",
+   "aliases": [],
+   "props": {
+    "impact": 4
+   }
+  },
+  {
+   "id": "RISK-PRIVACY",
+   "type": "risk",
+   "name": "Customer data disclosure and regulatory reporting",
+   "aliases": [],
+   "props": {
+    "impact": 5
+   }
+  },
+  {
+   "id": "RISK-FRAUD",
+   "type": "risk",
+   "name": "Fraudulent wire transfers",
+   "aliases": [],
+   "props": {
+    "impact": 5
+   }
+  },
+  {
+   "id": "CWE-119",
+   "type": "weakness",
+   "name": "Improper Restriction of Operations within the Bounds of a Memory Buffer",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "CWE-330",
+   "type": "weakness",
+   "name": "Use of Insufficiently Random Values",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "CVE-2023-4966",
+   "type": "vulnerability",
+   "name": "Citrix Bleed",
+   "aliases": [],
+   "props": {
+    "kev": true
+   }
+  },
+  {
+   "id": "CVE-2020-1472",
+   "type": "vulnerability",
+   "name": "Zerologon",
+   "aliases": [],
+   "props": {
+    "kev": true
+   }
+  },
+  {
+   "id": "CVE-2021-34527",
+   "type": "vulnerability",
+   "name": "PrintNightmare",
+   "aliases": [],
+   "props": {
+    "kev": true
+   }
+  },
+  {
+   "id": "CAPEC-123",
+   "type": "attack-pattern-class",
+   "name": "Buffer Manipulation",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "CAPEC-112",
+   "type": "attack-pattern-class",
+   "name": "Brute Force",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "T1110",
+   "type": "technique",
+   "name": "Brute Force",
+   "aliases": [],
+   "props": {
+    "tactics": [
+     "credential-access"
+    ]
+   }
+  },
+  {
+   "id": "ALERT-2001",
+   "type": "incident",
+   "name": "Credential phishing, Retail Banking",
+   "aliases": [],
+   "props": {
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": "secure-mailbox-verify.example",
+   "type": "domain",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "T1566.002",
+   "type": "technique",
+   "name": "Spearphishing Link",
+   "aliases": [],
+   "props": {
+    "tactics": [
+     "initial-access"
+    ]
+   }
+  },
+  {
+   "id": "ALERT-2002",
+   "type": "incident",
+   "name": "MFA fatigue, privileged SWIFT operator",
+   "aliases": [],
+   "props": {
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": "198.51.100.23",
+   "type": "ip",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "T1621",
+   "type": "technique",
+   "name": "Multi-Factor Authentication Request Generation",
+   "aliases": [],
+   "props": {
+    "tactics": [
+     "credential-access"
+    ]
+   }
+  },
+  {
+   "id": "T1557",
+   "type": "technique",
+   "name": "Adversary-in-the-Middle",
+   "aliases": [],
+   "props": {
+    "tactics": [
+     "credential-access",
+     "collection"
+    ]
+   }
+  },
+  {
+   "id": "ALERT-2003",
+   "type": "incident",
+   "name": "Ransomware precursor chain, workstation",
+   "aliases": [],
+   "props": {
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": "9f2c1a7d4e8b0c3f5a6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b",
+   "type": "file-hash",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "T1059.001",
+   "type": "technique",
+   "name": "PowerShell",
+   "aliases": [],
+   "props": {
+    "tactics": [
+     "execution"
+    ]
+   }
+  },
+  {
+   "id": "T1053.005",
+   "type": "technique",
+   "name": "Scheduled Task",
+   "aliases": [],
+   "props": {
+    "tactics": [
+     "execution",
+     "persistence",
+     "privilege-escalation"
+    ]
+   }
+  },
+  {
+   "id": "T1003.001",
+   "type": "technique",
+   "name": "LSASS Memory",
+   "aliases": [],
+   "props": {
+    "tactics": [
+     "credential-access"
+    ]
+   }
+  },
+  {
+   "id": "T1071.001",
+   "type": "technique",
+   "name": "Web Protocols",
+   "aliases": [],
+   "props": {
+    "tactics": [
+     "command-and-control"
+    ]
+   }
+  },
+  {
+   "id": "T1490",
+   "type": "technique",
+   "name": "Inhibit System Recovery",
+   "aliases": [],
+   "props": {
+    "tactics": [
+     "impact"
+    ]
+   }
+  },
+  {
+   "id": "ALERT-2004",
+   "type": "incident",
+   "name": "Beacon from core banking server",
+   "aliases": [],
+   "props": {
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": "203.0.113.77",
+   "type": "ip",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "ALERT-2006",
+   "type": "incident",
+   "name": "Known-exploited CVE on VPN gateway",
+   "aliases": [],
+   "props": {
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": "ALERT-2007",
+   "type": "incident",
+   "name": "Password spraying on VPN gateway",
+   "aliases": [],
+   "props": {
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": "198.51.100.101",
+   "type": "ip",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "198.51.100.102",
+   "type": "ip",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "198.51.100.103",
+   "type": "ip",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "198.51.100.104",
+   "type": "ip",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "198.51.100.105",
+   "type": "ip",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "198.51.100.106",
+   "type": "ip",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "198.51.100.107",
+   "type": "ip",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "198.51.100.108",
+   "type": "ip",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "198.51.100.109",
+   "type": "ip",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "198.51.100.110",
+   "type": "ip",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "198.51.100.111",
+   "type": "ip",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "198.51.100.112",
+   "type": "ip",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "198.51.100.113",
+   "type": "ip",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "198.51.100.114",
+   "type": "ip",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "T1110.003",
+   "type": "technique",
+   "name": "Password Spraying",
+   "aliases": [],
+   "props": {
+    "tactics": [
+     "credential-access"
+    ]
+   }
+  },
+  {
+   "id": "PAPER VAULT",
+   "type": "campaign",
+   "name": "",
+   "aliases": [
+    "Paper Vault"
+   ],
+   "props": {}
+  },
+  {
+   "id": "COPPER JACKAL",
+   "type": "threat-actor",
+   "name": "",
+   "aliases": [
+    "CJ-Affiliates",
+    "Copper Jackal"
+   ],
+   "props": {}
+  },
+  {
+   "id": "LedgerLock",
+   "type": "malware",
+   "name": "",
+   "aliases": [
+    "LLock",
+    "Ledger Lock"
+   ],
+   "props": {}
+  },
+  {
+   "id": "T1021.001",
+   "type": "technique",
+   "name": "Remote Desktop Protocol",
+   "aliases": [],
+   "props": {
+    "tactics": [
+     "lateral-movement"
+    ]
+   }
+  },
+  {
+   "id": "T1567.002",
+   "type": "technique",
+   "name": "Exfiltration to Cloud Storage",
+   "aliases": [],
+   "props": {
+    "tactics": [
+     "exfiltration"
+    ]
+   }
+  },
+  {
+   "id": "invoice-vault.example",
+   "type": "domain",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "T1486",
+   "type": "technique",
+   "name": "Data Encrypted for Impact",
+   "aliases": [],
+   "props": {
+    "tactics": [
+     "impact"
+    ]
+   }
+  },
+  {
+   "id": "VELVET HERON",
+   "type": "threat-actor",
+   "name": "",
+   "aliases": [
+    "Velvet Heron"
+   ],
+   "props": {}
+  },
+  {
+   "id": "PaleLantern",
+   "type": "malware",
+   "name": "",
+   "aliases": [
+    "Pale Lantern"
+   ],
+   "props": {}
+  },
+  {
+   "id": "cdn-ledger-sync.example",
+   "type": "domain",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "GLASS LEDGER",
+   "type": "campaign",
+   "name": "",
+   "aliases": [
+    "Glass Ledger",
+    "OP-GLASS-LEDGER"
+   ],
+   "props": {
+    "current": true
+   }
+  },
+  {
+   "id": "vault-upload.example",
+   "type": "domain",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  },
+  {
+   "id": "192.0.2.44",
+   "type": "ip",
+   "name": "",
+   "aliases": [],
+   "props": {}
+  }
+ ],
+ "edges": [
+  {
+   "s": "Northbridge Financial",
+   "r": "owns",
+   "o": "VPN-GW-01",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "asset-inventory",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "Northbridge Financial",
+   "r": "owns",
+   "o": "MAIL-GW-01",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "asset-inventory",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "Northbridge Financial",
+   "r": "owns",
+   "o": "WS-RET-0142",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "asset-inventory",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "Northbridge Financial",
+   "r": "owns",
+   "o": "WS-TRS-0007",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "asset-inventory",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "Northbridge Financial",
+   "r": "owns",
+   "o": "PRN-SRV-03",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "asset-inventory",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "Northbridge Financial",
+   "r": "owns",
+   "o": "DC-01",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "asset-inventory",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "Northbridge Financial",
+   "r": "owns",
+   "o": "BKP-SRV-01",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "asset-inventory",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "Northbridge Financial",
+   "r": "owns",
+   "o": "CBS-APP-01",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "asset-inventory",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "Northbridge Financial",
+   "r": "owns",
+   "o": "SWIFT-GW-01",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "asset-inventory",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "VPN-GW-01",
+   "r": "reaches",
+   "o": "WS-TRS-0007",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "network-map",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "VPN-GW-01",
+   "r": "reaches",
+   "o": "WS-RET-0142",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "network-map",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "MAIL-GW-01",
+   "r": "reaches",
+   "o": "WS-RET-0142",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "network-map",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "WS-RET-0142",
+   "r": "reaches",
+   "o": "DC-01",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "network-map",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "WS-RET-0142",
+   "r": "reaches",
+   "o": "PRN-SRV-03",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "network-map",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "WS-TRS-0007",
+   "r": "reaches",
+   "o": "SWIFT-GW-01",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "network-map",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "DC-01",
+   "r": "reaches",
+   "o": "CBS-APP-01",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "network-map",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "DC-01",
+   "r": "reaches",
+   "o": "BKP-SRV-01",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "network-map",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "DC-01",
+   "r": "reaches",
+   "o": "SWIFT-GW-01",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "network-map",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "SWIFT-GW-01",
+   "r": "exposes-to",
+   "o": "RISK-PAYMENTS",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "business-impact-analysis",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "CBS-APP-01",
+   "r": "exposes-to",
+   "o": "RISK-COREBANK",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "business-impact-analysis",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "BKP-SRV-01",
+   "r": "exposes-to",
+   "o": "RISK-RECOVERY",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "business-impact-analysis",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "CBS-APP-01",
+   "r": "exposes-to",
+   "o": "RISK-PRIVACY",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "business-impact-analysis",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "WS-TRS-0007",
+   "r": "exposes-to",
+   "o": "RISK-FRAUD",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "business-impact-analysis",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "SWIFT-GW-01",
+   "r": "exposes-to",
+   "o": "RISK-FRAUD",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "business-impact-analysis",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "CVE-2023-4966",
+   "r": "affects",
+   "o": "VPN-GW-01",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "vuln-scan",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "CVE-2023-4966",
+   "r": "has-weakness",
+   "o": "CWE-119",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "NVD-KEV",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "NVD-KEV",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "CVE-2020-1472",
+   "r": "affects",
+   "o": "DC-01",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "vuln-scan",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "CVE-2020-1472",
+   "r": "has-weakness",
+   "o": "CWE-330",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "NVD-KEV",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "NVD-KEV",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "CVE-2021-34527",
+   "r": "affects",
+   "o": "PRN-SRV-03",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "vuln-scan",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "CWE-119",
+   "r": "abused-by",
+   "o": "CAPEC-123",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "MITRE-CAPEC",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "MITRE-CAPEC",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "CWE-330",
+   "r": "abused-by",
+   "o": "CAPEC-112",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "MITRE-CAPEC",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "MITRE-CAPEC",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "CAPEC-112",
+   "r": "maps-to",
+   "o": "T1110",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "MITRE-CAPEC",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "MITRE-CAPEC",
+     "method": "structured"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2001",
+   "r": "involves",
+   "o": "MAIL-GW-01",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2001",
+     "method": "structured",
+     "seen": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2001",
+   "r": "involves",
+   "o": "secure-mailbox-verify.example",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2001",
+     "method": "structured",
+     "seen": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2001",
+   "r": "involves",
+   "o": "T1566.002",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2001",
+     "method": "structured",
+     "seen": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2002",
+   "r": "involves",
+   "o": "WS-TRS-0007",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2002",
+     "method": "structured",
+     "seen": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2002",
+   "r": "involves",
+   "o": "198.51.100.23",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2002",
+     "method": "structured",
+     "seen": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2002",
+   "r": "involves",
+   "o": "T1621",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2002",
+     "method": "structured",
+     "seen": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2002",
+   "r": "involves",
+   "o": "T1557",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2002",
+     "method": "structured",
+     "seen": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2003",
+   "r": "involves",
+   "o": "WS-RET-0142",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2003",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2003",
+   "r": "involves",
+   "o": "9f2c1a7d4e8b0c3f5a6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2003",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2003",
+   "r": "involves",
+   "o": "T1059.001",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2003",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2003",
+   "r": "involves",
+   "o": "T1053.005",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2003",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2003",
+   "r": "involves",
+   "o": "T1003.001",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2003",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2003",
+   "r": "involves",
+   "o": "T1071.001",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2003",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2003",
+   "r": "involves",
+   "o": "T1490",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2003",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2004",
+   "r": "involves",
+   "o": "CBS-APP-01",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2004",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2004",
+   "r": "involves",
+   "o": "203.0.113.77",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2004",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2004",
+   "r": "involves",
+   "o": "T1059.001",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2004",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2004",
+   "r": "involves",
+   "o": "T1053.005",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2004",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2004",
+   "r": "involves",
+   "o": "T1071.001",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2004",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2006",
+   "r": "involves",
+   "o": "VPN-GW-01",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2006",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2006",
+   "r": "involves",
+   "o": "CVE-2023-4966",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2006",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2007",
+   "r": "involves",
+   "o": "VPN-GW-01",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2007",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2007",
+   "r": "involves",
+   "o": "198.51.100.101",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2007",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2007",
+   "r": "involves",
+   "o": "198.51.100.102",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2007",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2007",
+   "r": "involves",
+   "o": "198.51.100.103",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2007",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2007",
+   "r": "involves",
+   "o": "198.51.100.104",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2007",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2007",
+   "r": "involves",
+   "o": "198.51.100.105",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2007",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2007",
+   "r": "involves",
+   "o": "198.51.100.106",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2007",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2007",
+   "r": "involves",
+   "o": "198.51.100.107",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2007",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2007",
+   "r": "involves",
+   "o": "198.51.100.108",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2007",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2007",
+   "r": "involves",
+   "o": "198.51.100.109",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2007",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2007",
+   "r": "involves",
+   "o": "198.51.100.110",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2007",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2007",
+   "r": "involves",
+   "o": "198.51.100.111",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2007",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2007",
+   "r": "involves",
+   "o": "198.51.100.112",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2007",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2007",
+   "r": "involves",
+   "o": "198.51.100.113",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2007",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2007",
+   "r": "involves",
+   "o": "198.51.100.114",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2007",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "ALERT-2007",
+   "r": "involves",
+   "o": "T1110.003",
+   "belief": 0.95,
+   "support": 0.95,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "internal-SIEM",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "ALERT-2007",
+     "method": "structured",
+     "seen": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "s": "PAPER VAULT",
+   "r": "attributed-to",
+   "o": "COPPER JACKAL",
+   "belief": 0.56,
+   "support": 0.56,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "FinISAC-share",
+     "reliability": "B",
+     "credibility": 2,
+     "ref": "RPT-01",
+     "seen": "2025-10-20",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "The PAPER VAULT campaign is attributed to COPPER JACKAL. PAPER VAULT used LedgerLock against two credit unions",
+     "origin": "FinISAC-share:RPT-01",
+     "tlp": "AMBER"
+    }
+   ]
+  },
+  {
+   "s": "PAPER VAULT",
+   "r": "uses",
+   "o": "LedgerLock",
+   "belief": 0.56,
+   "support": 0.56,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "FinISAC-share",
+     "reliability": "B",
+     "credibility": 2,
+     "ref": "RPT-01",
+     "seen": "2025-10-20",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "The PAPER VAULT campaign is attributed to COPPER JACKAL. PAPER VAULT used LedgerLock against two credit unions",
+     "origin": "FinISAC-share:RPT-01",
+     "tlp": "AMBER"
+    }
+   ]
+  },
+  {
+   "s": "PAPER VAULT",
+   "r": "uses",
+   "o": "T1021.001",
+   "belief": 0.56,
+   "support": 0.56,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "FinISAC-share",
+     "reliability": "B",
+     "credibility": 2,
+     "ref": "RPT-01",
+     "seen": "2025-10-20",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "PAPER VAULT used T1021.001, T1003.001 and T1567.002",
+     "origin": "FinISAC-share:RPT-01",
+     "tlp": "AMBER"
+    }
+   ]
+  },
+  {
+   "s": "PAPER VAULT",
+   "r": "uses",
+   "o": "T1003.001",
+   "belief": 0.56,
+   "support": 0.56,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "FinISAC-share",
+     "reliability": "B",
+     "credibility": 2,
+     "ref": "RPT-01",
+     "seen": "2025-10-20",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "PAPER VAULT used T1021.001, T1003.001 and T1567.002",
+     "origin": "FinISAC-share:RPT-01",
+     "tlp": "AMBER"
+    }
+   ]
+  },
+  {
+   "s": "PAPER VAULT",
+   "r": "uses",
+   "o": "T1567.002",
+   "belief": 0.56,
+   "support": 0.56,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "FinISAC-share",
+     "reliability": "B",
+     "credibility": 2,
+     "ref": "RPT-01",
+     "seen": "2025-10-20",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "PAPER VAULT used T1021.001, T1003.001 and T1567.002",
+     "origin": "FinISAC-share:RPT-01",
+     "tlp": "AMBER"
+    }
+   ]
+  },
+  {
+   "s": "PAPER VAULT",
+   "r": "exploits",
+   "o": "CVE-2020-1472",
+   "belief": 0.56,
+   "support": 0.56,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "FinISAC-share",
+     "reliability": "B",
+     "credibility": 2,
+     "ref": "RPT-01",
+     "seen": "2025-10-20",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "PAPER VAULT exploited CVE-2020-1472 on unpatched domain controllers",
+     "origin": "FinISAC-share:RPT-01",
+     "tlp": "AMBER"
+    }
+   ]
+  },
+  {
+   "s": "PAPER VAULT",
+   "r": "uses",
+   "o": "invoice-vault.example",
+   "belief": 0.135,
+   "support": 0.135,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "tentative",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "FinISAC-share",
+     "reliability": "B",
+     "credibility": 2,
+     "ref": "RPT-01",
+     "seen": "2025-10-20",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "PAPER VAULT used the domain invoice-vault.example, which resolved to 203.0.113.77.",
+     "origin": "FinISAC-share:RPT-01",
+     "tlp": "AMBER"
+    }
+   ]
+  },
+  {
+   "s": "invoice-vault.example",
+   "r": "resolves-to",
+   "o": "203.0.113.77",
+   "belief": 0.135,
+   "support": 0.135,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "tentative",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "FinISAC-share",
+     "reliability": "B",
+     "credibility": 2,
+     "ref": "RPT-01",
+     "seen": "2025-10-20",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "PAPER VAULT used the domain invoice-vault.example, which resolved to 203.0.113.77.",
+     "origin": "FinISAC-share:RPT-01",
+     "tlp": "AMBER"
+    }
+   ]
+  },
+  {
+   "s": "COPPER JACKAL",
+   "r": "uses",
+   "o": "LedgerLock",
+   "belief": 0.81,
+   "support": 0.81,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "GovCERT-CA",
+     "reliability": "A",
+     "credibility": 2,
+     "ref": "RPT-02",
+     "seen": "2026-12-09",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "COPPER JACKAL affiliates use the LedgerLock ransomware against Canadian financial institutions",
+     "origin": "GovCERT-CA:RPT-02",
+     "tlp": "CLEAR"
+    },
+    {
+     "source": "OSINT-community",
+     "reliability": "C",
+     "credibility": 3,
+     "ref": "RPT-03",
+     "seen": "2026-12-10",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "COPPER JACKAL uses LedgerLock",
+     "origin": "GovCERT-CA:RPT-02",
+     "tlp": "CLEAR"
+    }
+   ]
+  },
+  {
+   "s": "LedgerLock",
+   "r": "communicates-with",
+   "o": "203.0.113.77",
+   "belief": 0.791,
+   "support": 0.791,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "GovCERT-CA",
+     "reliability": "A",
+     "credibility": 2,
+     "ref": "RPT-02",
+     "seen": "2026-12-09",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "LedgerLock communicates with 203.0.113.77 over HTTPS. The group exploits CVE-2023-4966 to hijack authenticated VPN sessions",
+     "origin": "GovCERT-CA:RPT-02",
+     "tlp": "CLEAR"
+    },
+    {
+     "source": "OSINT-community",
+     "reliability": "C",
+     "credibility": 3,
+     "ref": "RPT-03",
+     "seen": "2026-12-10",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "LedgerLock communicates with 203.0.113.77.",
+     "origin": "GovCERT-CA:RPT-02",
+     "tlp": "CLEAR"
+    }
+   ]
+  },
+  {
+   "s": "LedgerLock",
+   "r": "exploits",
+   "o": "CVE-2023-4966",
+   "belief": 0.04,
+   "support": 0.81,
+   "refute": 0.95,
+   "origins": 1,
+   "label": "tentative",
+   "conflict": true,
+   "assertions": [
+    {
+     "source": "GovCERT-CA",
+     "reliability": "A",
+     "credibility": 2,
+     "ref": "RPT-02",
+     "seen": "2026-12-09",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "LedgerLock communicates with 203.0.113.77 over HTTPS. The group exploits CVE-2023-4966 to hijack authenticated VPN sessions",
+     "origin": "GovCERT-CA:RPT-02",
+     "tlp": "CLEAR"
+    },
+    {
+     "source": "analyst",
+     "reliability": "A",
+     "credibility": 1,
+     "ref": "CORR-01",
+     "method": "analyst",
+     "seen": "2026-12-16",
+     "quote": "'The group' refers to COPPER JACKAL, not to the LedgerLock malware.",
+     "negated": true
+    }
+   ]
+  },
+  {
+   "s": "LedgerLock",
+   "r": "uses",
+   "o": "T1486",
+   "belief": 0.81,
+   "support": 0.81,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "GovCERT-CA",
+     "reliability": "A",
+     "credibility": 2,
+     "ref": "RPT-02",
+     "seen": "2026-12-09",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "LedgerLock uses T1486 and T1490 to encrypt data and block recovery",
+     "origin": "GovCERT-CA:RPT-02",
+     "tlp": "CLEAR"
+    }
+   ]
+  },
+  {
+   "s": "LedgerLock",
+   "r": "uses",
+   "o": "T1490",
+   "belief": 0.81,
+   "support": 0.81,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "GovCERT-CA",
+     "reliability": "A",
+     "credibility": 2,
+     "ref": "RPT-02",
+     "seen": "2026-12-09",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "LedgerLock uses T1486 and T1490 to encrypt data and block recovery",
+     "origin": "GovCERT-CA:RPT-02",
+     "tlp": "CLEAR"
+    }
+   ]
+  },
+  {
+   "s": "COPPER JACKAL",
+   "r": "uses",
+   "o": "T1003.001",
+   "belief": 0.81,
+   "support": 0.81,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "GovCERT-CA",
+     "reliability": "A",
+     "credibility": 2,
+     "ref": "RPT-02",
+     "seen": "2026-12-09",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "COPPER JACKAL uses T1003.001 to steal credentials and T1567.002 to move data out before encryption.",
+     "origin": "GovCERT-CA:RPT-02",
+     "tlp": "CLEAR"
+    }
+   ]
+  },
+  {
+   "s": "COPPER JACKAL",
+   "r": "uses",
+   "o": "T1567.002",
+   "belief": 0.81,
+   "support": 0.81,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "GovCERT-CA",
+     "reliability": "A",
+     "credibility": 2,
+     "ref": "RPT-02",
+     "seen": "2026-12-09",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "COPPER JACKAL uses T1003.001 to steal credentials and T1567.002 to move data out before encryption.",
+     "origin": "GovCERT-CA:RPT-02",
+     "tlp": "CLEAR"
+    }
+   ]
+  },
+  {
+   "s": "VELVET HERON",
+   "r": "uses",
+   "o": "PaleLantern",
+   "belief": 0.569,
+   "support": 0.569,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "VendorX-TI",
+     "reliability": "B",
+     "credibility": 3,
+     "ref": "RPT-04",
+     "seen": "2026-12-11",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "VELVET HERON uses PaleLantern",
+     "origin": "VendorX-TI:RPT-04",
+     "tlp": "GREEN"
+    }
+   ]
+  },
+  {
+   "s": "PaleLantern",
+   "r": "communicates-with",
+   "o": "cdn-ledger-sync.example",
+   "belief": 0.559,
+   "support": 0.559,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "VendorX-TI",
+     "reliability": "B",
+     "credibility": 3,
+     "ref": "RPT-04",
+     "seen": "2026-12-11",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "PaleLantern communicates with cdn-ledger-sync.example",
+     "origin": "VendorX-TI:RPT-04",
+     "tlp": "GREEN"
+    }
+   ]
+  },
+  {
+   "s": "cdn-ledger-sync.example",
+   "r": "resolves-to",
+   "o": "203.0.113.77",
+   "belief": 0.559,
+   "support": 0.559,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "VendorX-TI",
+     "reliability": "B",
+     "credibility": 3,
+     "ref": "RPT-04",
+     "seen": "2026-12-11",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "The domain cdn-ledger-sync.example resolves to 203.0.113.77",
+     "origin": "VendorX-TI:RPT-04",
+     "tlp": "GREEN"
+    }
+   ]
+  },
+  {
+   "s": "GLASS LEDGER",
+   "r": "attributed-to",
+   "o": "VELVET HERON",
+   "belief": 0.092,
+   "support": 0.284,
+   "refute": 0.676,
+   "origins": 1,
+   "label": "tentative",
+   "conflict": true,
+   "assertions": [
+    {
+     "source": "VendorX-TI",
+     "reliability": "B",
+     "credibility": 3,
+     "ref": "RPT-04",
+     "seen": "2026-12-11",
+     "method": "pattern",
+     "hedge": 0.5,
+     "negated": false,
+     "quote": "GLASS LEDGER may be attributed to VELVET HERON. VELVET HERON uses T1566.002, T1059.001 and T1053.005",
+     "origin": "VendorX-TI:RPT-04",
+     "tlp": "GREEN"
+    },
+    {
+     "source": "GovCERT-CA",
+     "reliability": "A",
+     "credibility": 3,
+     "ref": "RPT-06",
+     "seen": "2026-12-14",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": true,
+     "quote": "We found no evidence that GLASS LEDGER is attributed to VELVET HERON. GLASS LEDGER uses vault-upload.example for exfiltration (T1567.002).",
+     "origin": "GovCERT-CA:RPT-06",
+     "tlp": "GREEN"
+    }
+   ]
+  },
+  {
+   "s": "VELVET HERON",
+   "r": "uses",
+   "o": "T1566.002",
+   "belief": 0.569,
+   "support": 0.569,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "VendorX-TI",
+     "reliability": "B",
+     "credibility": 3,
+     "ref": "RPT-04",
+     "seen": "2026-12-11",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "GLASS LEDGER may be attributed to VELVET HERON. VELVET HERON uses T1566.002, T1059.001 and T1053.005",
+     "origin": "VendorX-TI:RPT-04",
+     "tlp": "GREEN"
+    }
+   ]
+  },
+  {
+   "s": "VELVET HERON",
+   "r": "uses",
+   "o": "T1059.001",
+   "belief": 0.569,
+   "support": 0.569,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "VendorX-TI",
+     "reliability": "B",
+     "credibility": 3,
+     "ref": "RPT-04",
+     "seen": "2026-12-11",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "GLASS LEDGER may be attributed to VELVET HERON. VELVET HERON uses T1566.002, T1059.001 and T1053.005",
+     "origin": "VendorX-TI:RPT-04",
+     "tlp": "GREEN"
+    }
+   ]
+  },
+  {
+   "s": "VELVET HERON",
+   "r": "uses",
+   "o": "T1053.005",
+   "belief": 0.569,
+   "support": 0.569,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "VendorX-TI",
+     "reliability": "B",
+     "credibility": 3,
+     "ref": "RPT-04",
+     "seen": "2026-12-11",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "GLASS LEDGER may be attributed to VELVET HERON. VELVET HERON uses T1566.002, T1059.001 and T1053.005",
+     "origin": "VendorX-TI:RPT-04",
+     "tlp": "GREEN"
+    }
+   ]
+  },
+  {
+   "s": "9f2c1a7d4e8b0c3f5a6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b",
+   "r": "indicates",
+   "o": "PaleLantern",
+   "belief": 0.569,
+   "support": 0.569,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "VendorX-TI",
+     "reliability": "B",
+     "credibility": 3,
+     "ref": "RPT-04",
+     "seen": "2026-12-11",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "The file hash 9f2c1a7d4e8b0c3f5a6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b indicates PaleLantern.",
+     "origin": "VendorX-TI:RPT-04",
+     "tlp": "GREEN"
+    }
+   ]
+  },
+  {
+   "s": "GLASS LEDGER",
+   "r": "targets",
+   "o": "Northbridge Financial",
+   "belief": 0.681,
+   "support": 0.681,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "FinISAC-share",
+     "reliability": "B",
+     "credibility": 2,
+     "ref": "RPT-05",
+     "seen": "2026-12-12",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "The GLASS LEDGER campaign targets Northbridge Financial and other Canadian banks",
+     "origin": "FinISAC-share:RPT-05",
+     "tlp": "AMBER"
+    }
+   ]
+  },
+  {
+   "s": "GLASS LEDGER",
+   "r": "uses",
+   "o": "secure-mailbox-verify.example",
+   "belief": 0.674,
+   "support": 0.674,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "FinISAC-share",
+     "reliability": "B",
+     "credibility": 2,
+     "ref": "RPT-05",
+     "seen": "2026-12-12",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "GLASS LEDGER uses the domain secure-mailbox-verify.example for credential phishing (T1566.002)",
+     "origin": "FinISAC-share:RPT-05",
+     "tlp": "AMBER"
+    }
+   ]
+  },
+  {
+   "s": "GLASS LEDGER",
+   "r": "uses",
+   "o": "T1566.002",
+   "belief": 0.683,
+   "support": 0.683,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "FinISAC-share",
+     "reliability": "B",
+     "credibility": 2,
+     "ref": "RPT-05",
+     "seen": "2026-12-12",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "GLASS LEDGER uses the domain secure-mailbox-verify.example for credential phishing (T1566.002)",
+     "origin": "FinISAC-share:RPT-05",
+     "tlp": "AMBER"
+    }
+   ]
+  },
+  {
+   "s": "secure-mailbox-verify.example",
+   "r": "resolves-to",
+   "o": "198.51.100.23",
+   "belief": 0.674,
+   "support": 0.674,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "FinISAC-share",
+     "reliability": "B",
+     "credibility": 2,
+     "ref": "RPT-05",
+     "seen": "2026-12-12",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "The domain secure-mailbox-verify.example resolves to 198.51.100.23",
+     "origin": "FinISAC-share:RPT-05",
+     "tlp": "AMBER"
+    }
+   ]
+  },
+  {
+   "s": "GLASS LEDGER",
+   "r": "uses",
+   "o": "T1621",
+   "belief": 0.683,
+   "support": 0.683,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "FinISAC-share",
+     "reliability": "B",
+     "credibility": 2,
+     "ref": "RPT-05",
+     "seen": "2026-12-12",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "GLASS LEDGER uses T1621 push fatigue and T1557 to capture sessions",
+     "origin": "FinISAC-share:RPT-05",
+     "tlp": "AMBER"
+    }
+   ]
+  },
+  {
+   "s": "GLASS LEDGER",
+   "r": "uses",
+   "o": "T1557",
+   "belief": 0.683,
+   "support": 0.683,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "FinISAC-share",
+     "reliability": "B",
+     "credibility": 2,
+     "ref": "RPT-05",
+     "seen": "2026-12-12",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "GLASS LEDGER uses T1621 push fatigue and T1557 to capture sessions",
+     "origin": "FinISAC-share:RPT-05",
+     "tlp": "AMBER"
+    }
+   ]
+  },
+  {
+   "s": "GLASS LEDGER",
+   "r": "uses",
+   "o": "PaleLantern",
+   "belief": 0.683,
+   "support": 0.683,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "FinISAC-share",
+     "reliability": "B",
+     "credibility": 2,
+     "ref": "RPT-05",
+     "seen": "2026-12-12",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "GLASS LEDGER uses the PaleLantern loader",
+     "origin": "FinISAC-share:RPT-05",
+     "tlp": "AMBER"
+    }
+   ]
+  },
+  {
+   "s": "PaleLantern",
+   "r": "drops",
+   "o": "LedgerLock",
+   "belief": 0.684,
+   "support": 0.684,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "FinISAC-share",
+     "reliability": "B",
+     "credibility": 2,
+     "ref": "RPT-05",
+     "seen": "2026-12-12",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "PaleLantern drops LedgerLock",
+     "origin": "FinISAC-share:RPT-05",
+     "tlp": "AMBER"
+    }
+   ]
+  },
+  {
+   "s": "GLASS LEDGER",
+   "r": "exploits",
+   "o": "CVE-2023-4966",
+   "belief": 0.683,
+   "support": 0.683,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "FinISAC-share",
+     "reliability": "B",
+     "credibility": 2,
+     "ref": "RPT-05",
+     "seen": "2026-12-12",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "GLASS LEDGER exploits CVE-2023-4966 on remote access gateways.",
+     "origin": "FinISAC-share:RPT-05",
+     "tlp": "AMBER"
+    }
+   ]
+  },
+  {
+   "s": "GLASS LEDGER",
+   "r": "attributed-to",
+   "o": "COPPER JACKAL",
+   "belief": 0.575,
+   "support": 0.575,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "GovCERT-CA",
+     "reliability": "A",
+     "credibility": 3,
+     "ref": "RPT-06",
+     "seen": "2026-12-14",
+     "method": "pattern",
+     "hedge": 0.85,
+     "negated": false,
+     "quote": "GLASS LEDGER is likely attributed to COPPER JACKAL, based on shared infrastructure",
+     "origin": "GovCERT-CA:RPT-06",
+     "tlp": "GREEN"
+    }
+   ]
+  },
+  {
+   "s": "GLASS LEDGER",
+   "r": "uses",
+   "o": "vault-upload.example",
+   "belief": 0.672,
+   "support": 0.672,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "GovCERT-CA",
+     "reliability": "A",
+     "credibility": 3,
+     "ref": "RPT-06",
+     "seen": "2026-12-14",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "We found no evidence that GLASS LEDGER is attributed to VELVET HERON. GLASS LEDGER uses vault-upload.example for exfiltration (T1567.002).",
+     "origin": "GovCERT-CA:RPT-06",
+     "tlp": "GREEN"
+    }
+   ]
+  },
+  {
+   "s": "GLASS LEDGER",
+   "r": "uses",
+   "o": "T1567.002",
+   "belief": 0.676,
+   "support": 0.676,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "probable",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "GovCERT-CA",
+     "reliability": "A",
+     "credibility": 3,
+     "ref": "RPT-06",
+     "seen": "2026-12-14",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "We found no evidence that GLASS LEDGER is attributed to VELVET HERON. GLASS LEDGER uses vault-upload.example for exfiltration (T1567.002).",
+     "origin": "GovCERT-CA:RPT-06",
+     "tlp": "GREEN"
+    }
+   ]
+  },
+  {
+   "s": "LedgerLock",
+   "r": "communicates-with",
+   "o": "192.0.2.44",
+   "belief": 0.008,
+   "support": 0.008,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "tentative",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "OSINT-community",
+     "reliability": "C",
+     "credibility": 3,
+     "ref": "RPT-07",
+     "seen": "2024-03-02",
+     "method": "pattern",
+     "hedge": 1.0,
+     "negated": false,
+     "quote": "LedgerLock communicates with 192.0.2.44.",
+     "origin": "OSINT-community:RPT-07",
+     "tlp": "CLEAR"
+    }
+   ]
+  },
+  {
+   "s": "COPPER JACKAL",
+   "r": "exploits",
+   "o": "CVE-2023-4966",
+   "belief": 0.852,
+   "support": 0.852,
+   "refute": 0.0,
+   "origins": 1,
+   "label": "confirmed",
+   "conflict": false,
+   "assertions": [
+    {
+     "source": "GovCERT-CA",
+     "reliability": "A",
+     "credibility": 2,
+     "ref": "CORR-01",
+     "method": "analyst",
+     "seen": "2026-12-09",
+     "quote": "'The group' refers to COPPER JACKAL, not to the LedgerLock malware.",
+     "origin": "GovCERT-CA:RPT-02"
+    }
+   ]
+  }
+ ]
+}
