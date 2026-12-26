@@ -67,7 +67,7 @@ def demo(out):
     line("6. Research challenges")
     for c in d["challenges"]:
         print(f"  [{'PASS' if c['ok'] else 'FAIL'}] {c['challenge']:<32} {c['with']}")
-    line("7. Brief requirements")
+    line("7. Design requirements")
     ok = show_checks(d)
     write_outputs(d, out)
     return ok
@@ -80,7 +80,7 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="aegis_kg")
     ap.add_argument("--out", default="kg_output", help="output folder")
     sub = ap.add_subparsers(dest="cmd", required=True)
-    for c, t in (("demo", "full run, files and checks"), ("verify", "brief requirements only"), ("challenges", "ten research challenges"), ("benchmark", "TIP against graph"),
+    for c, t in (("demo", "full run, files and checks"), ("verify", "requirement checks only"), ("challenges", "ten research challenges"), ("benchmark", "TIP against graph"),
                  ("extract", "score the extractor"), ("linkpred", "link prediction on ATT&CK"), ("correlate", "cluster alerts"), ("attribution", "competing hypotheses"), ("patch", "patch order"), ("serve", "TAXII server")):
         sub.add_parser(c, help=t)
     p = sub.add_parser("path", help="explain how two entities are connected")

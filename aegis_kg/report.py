@@ -91,14 +91,14 @@ def render(d) -> str:
     H = []
     w = H.append
     w(f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AEGIS-KG dashboard</title><style>{CSS}</style><main>')
-    w('<h1>AEGIS-KG</h1><div class="mut">A CTI knowledge graph layer for a bank. Project B prototype. The bank, actors, reports and indicators are fictional; ATT&amp;CK, CVE, CWE and CAPEC identifiers are real.</div>')
+    w('<h1>AEGIS-KG</h1><div class="mut">A CTI knowledge graph layer for a bank. Research prototype. The bank, actors, reports and indicators are fictional; ATT&amp;CK, CVE, CWE and CAPEC identifiers are real.</div>')
     big = d["correlation"]["clusters"][0]
     w('<div class="kpi">' + "".join(f'<div class="card"><b>{v}</b><span class="mut">{t}</span></div>' for v, t in (
         (f"{st['nodes']} / {st['edges']}", "nodes / relationships"), (f"{len(big)} of 6", "alerts joined into one case"), (f"{a['full']['posterior'][a['full']['leading']]:.2f}", f"for {a['full']['leading']}: attribution withheld"),
-        (f"{sum(c[2] for c in ck)}/{len(ck)}", "brief requirements checked"))) + "</div>")
+        (f"{sum(c[2] for c in ck)}/{len(ck)}", "design requirements checked"))) + "</div>")
     w('<h2>Explore the graph</h2><p class="mut">Select a node to isolate it, drag to move it, and raise the belief cut-off to hide weak claims. The 14 password-spraying addresses are left out of this view.</p><div class="card"><div class="ctl"><label>Minimum belief <input id="min" type="range" min="0" max="0.9" step="0.05" value="0"> <span id="mv">0.00</span></label>'
       '<span class="key"><i style="background:var(--s2)"></i>Adversary<i style="background:var(--s1)"></i>Indicator<i style="background:var(--s3)"></i>Bank<i style="background:var(--grey)"></i>Vulnerability, technique, taxonomy</span></div><svg id="g" role="group" aria-label="Interactive knowledge graph"></svg><div id="info" class="mut">Point at a node to see its evidence.</div></div>')
-    w('<h2>Ransomware knowledge graph (Task 5)</h2><div class="white scroll">' + render_svg(kg) + "</div>")
+    w('<h2>Ransomware knowledge graph</h2><div class="white scroll">' + render_svg(kg) + "</div>")
     w('<h2>Why are two things connected?</h2><div class="card scroll"><div class="ctl"><label>Question <select id="ps"></select></label></div><div id="po"></div></div>')
     w("<h3>How stable is the correlation?</h3><p>The result depends on the cut-off. At 0.20 five alerts form one case; at 0.25 the case splits. ALERT-2007, the control, is never merged. ALERT-2006 is an exposure found by a scan, not an attack.</p>")
     w(table(["Cut-off", "Groups with more than one alert"], [[f"{r['threshold']:.2f}", "; ".join(", ".join(c) for c in r["clusters"] if len(c) > 1) or "none"] for r in threshold_sweep(kg)]))
@@ -106,9 +106,9 @@ def render(d) -> str:
     act = [x for x in a["full"]["posterior"]]
     w(table(["Hypothesis", "Share", *[f"without {s}" for s in a["without"]]], [[x, f"{a['full']['posterior'][x]:.2f}", *[f"{r['p']:.2f}" if x == a["full"]["leading"] else ("leads" if r["leading"] == x else "") for r in a["without"].values()]] for x in act], {1, 2, 3, 4, 5}))
     w(table(["Evidence", "Strength", "Base rate", act[0], act[1]], [[r["evidence"], r["strength"], r["base_rate"], f"{r[act[0]]:+.2f}", f"{r[act[1]]:+.2f}"] for r in a["full"]["evidence"]], {1, 2, 3, 4}))
-    w("<h2>TIP against knowledge graph (Task 6)</h2><p>Both sides receive the same reports. The baseline is a flat indicator table with tags and expiry, not a commercial TIP. The questions and the scenario were written for this prototype, so the graph's perfect score shows what the structure allows, not how it would perform on real data.</p>")
+    w("<h2>TIP against knowledge graph</h2><p>Both sides receive the same reports. The baseline is a flat indicator table with tags and expiry, not a commercial TIP. The questions and the scenario were written for this prototype, so the graph's perfect score shows what the structure allows, not how it would perform on real data.</p>")
     w(table(["Capability", "Question", "Flat TIP (F1)", "Graph (F1)"], [[r["capability"], r["question"], f"{r['tip_f1']:.2f}", f"{r['kg_f1']:.2f}"] for r in d["benchmark"]], {2, 3}))
-    w(f"<h2>AI on the graph (Task 4)</h2><h3>Extraction from reports</h3><p>The patterns reach F1 {e['dev']['f1']:.2f} on the texts they were written for and {e['held_out']['f1']:.2f} on three texts they had not seen. The drop is the honest result: hand-written patterns do not generalise.</p>")
+    w(f"<h2>AI on the graph</h2><h3>Extraction from reports</h3><p>The patterns reach F1 {e['dev']['f1']:.2f} on the texts they were written for and {e['held_out']['f1']:.2f} on three texts they had not seen. The drop is the honest result: hand-written patterns do not generalise.</p>")
     w(table(["Texts", "Precision", "Recall", "F1", "Triples"], [[k.replace("_", "-"), v["precision"], v["recall"], v["f1"], v["gold"]] for k, v in e.items()], {1, 2, 3, 4}))
     w("<h3>Gate for LLM output</h3>" + table(["Candidate triple (hand-written sample)", "Verdict"], [[" ".join(x["triple"]), x["verdict"]] for x in d["llm_gate"]]))
     if lp:
@@ -119,8 +119,8 @@ def render(d) -> str:
     w("<h3>Predicted next techniques to hunt for</h3><p>Predictions are hunting ideas. They are never written into the graph as facts.</p>" + table(["Technique", "Tactics", "Because these real groups share behaviour"], [[f"{x['technique']} {x['name']}", ", ".join(x["tactics"]), ", ".join(x["because"])] for x in d["hunts"]]))
     w("<h3>Most similar real groups</h3><p>Similar behaviour is not attribution.</p>" + table(["Group", "Similarity", "Shared techniques"], [[f"{x['name']} ({x['group']})", f"{x['score']:.2f}", ", ".join(x["shared"])] for x in d["similar"]], {1}))
     w("<h2>Patch order</h2>" + table(["CVE", "Asset", "Score", "Used by", "Business risks reachable"], [[r["cve"], r["asset"], r["score"], ", ".join(r["used_by"]) or "no link", r["reachable_risks"]] for r in patch_priority(kg)], {2, 4}))
-    w("<h2>Research challenges, tested (Task 7)</h2>" + table(["Challenge", "Control", "Without", "With", "What remains", "Test"], [[c["challenge"], c["control"], c["without"], c["with"], c["residual"], mark(c["ok"])] for c in d["challenges"]]))
-    w("<h2>Limits of IOC-based CTI (Task 1)</h2>" + table(["Limit", "Where the prototype shows it"], LIMITS))
-    w("<h2>Check against the brief</h2>" + table(["ID", "Requirement", "Result", "Detail"], [[i, n, mark(o), x] for i, n, o, x in ck]))
+    w("<h2>Research challenges, tested</h2>" + table(["Challenge", "Control", "Without", "With", "What remains", "Test"], [[c["challenge"], c["control"], c["without"], c["with"], c["residual"], mark(c["ok"])] for c in d["challenges"]]))
+    w("<h2>Limits of IOC-based CTI</h2>" + table(["Limit", "Where the prototype shows it"], LIMITS))
+    w("<h2>Check against the requirements</h2>" + table(["ID", "Requirement", "Result", "Detail"], [[i, n, mark(o), x] for i, n, o, x in ck]))
     w("</main><script>" + JS.replace("__DATA__", data) + "</script></html>")
     return "\n".join(H)

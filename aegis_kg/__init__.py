@@ -1,4 +1,4 @@
-"""AEGIS-KG: a CTI knowledge graph layer for a bank (coursework, Project B)."""
+"""AEGIS-KG: a CTI knowledge graph layer for a bank."""
 from pathlib import Path
 from datetime import date
 import json

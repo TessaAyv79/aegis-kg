@@ -1,4 +1,4 @@
-"""`verify`: checks the prototype against every task of the Project B brief."""
+"""`verify`: checks the prototype against every design requirement."""
 from __future__ import annotations
 
 from . import challenges, extract, linkpred, stix_io, taxii, tip

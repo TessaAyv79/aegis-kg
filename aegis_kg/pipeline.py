@@ -1,6 +1,6 @@
 """Ingestion pipeline: structured feeds + reports -> guards -> graph.
 
-Each guard exists because of a risk in the brief (Task 7). `guards=False`
+Each guard exists because of a known risk. `guards=False`
 rebuilds the same graph without them, so the red-team module can measure what
 the guards are worth.
 """
