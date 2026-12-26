@@ -1,8 +1,8 @@
 # AEGIS-KG
 
-A CTI knowledge graph layer for a bank. Coursework prototype for *Advanced Threat Intelligence and Analysis*, Project B: *Enhancing Cyber Threat Intelligence Using Knowledge Graphs, Graph Analytics, and Artificial Intelligence*.
+A CTI knowledge graph layer for a bank. It combines knowledge graphs, graph analytics and AI.
 
-It uses the same fictional bank and alerts as AEGIS-SOC (Project D). AEGIS-SOC decides what to do about one alert. AEGIS-KG shows how alerts, reports, actors, vulnerabilities and business risks connect.
+It uses the same fictional bank and alerts as [AEGIS-SOC](https://github.com/TessaAyv79/aegis-soc). AEGIS-SOC decides what to do about one alert. AEGIS-KG shows how alerts, reports, actors, vulnerabilities and business risks connect.
 
 The bank, actors, campaigns, malware, reports and indicators are **fictional** (RFC 5737 addresses, `.example` domains). ATT&CK v20.1 techniques and groups, CVE, CWE and CAPEC identifiers are **real**.
 
@@ -19,7 +19,7 @@ On Windows, double-click `run_demo.bat`. The last check should read `RESULT: ALL
 | Command | Shows |
 |---|---|
 | `demo` | Everything, and writes the dashboard, diagram, STIX bundle and Neo4j script |
-| `verify` | 12 checks against the brief |
+| `verify` | 12 checks against the design requirements |
 | `path ALERT-2001 ALERT-2004` | Why two things are connected, with beliefs and sources |
 | `correlate` | Which alerts form one case |
 | `attribution` | The attribution statement |
