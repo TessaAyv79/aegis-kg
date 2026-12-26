@@ -1,4 +1,8 @@
+<img src="https://tessaayv79.github.io/assets/art/aegis-kg.svg" width="100%" alt="A knowledge graph connecting entities.">
+
 # AEGIS-KG
+
+[Project brief (PDF)](https://tessaayv79.github.io/briefs/aegis-kg.pdf) · [Portfolio](https://tessaayv79.github.io)
 
 A CTI knowledge graph layer for a bank. It combines knowledge graphs, graph analytics and AI.
 
